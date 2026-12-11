@@ -93,15 +93,26 @@ def pick_asset(assets, current_file):
 
 
 def version_from(tag, asset_name, current_version):
-    if tag not in ("latest", "nightly"):
-        v = tag[1:] if tag.startswith("v") and len(tag) > 1 and tag[1].isdigit() else tag
-        return v
-    # moving tag: try <name>-<version>-... / <name>_<version>.ipa patterns
-    stem = re.sub(r"\.ipa$", "", asset_name, flags=re.I)
-    m = re.search(r"[-_](\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+\+[0-9a-f]+)?)(?:[-_]|$)", stem)
-    if m:
-        return m.group(1)
-    return current_version
+    if tag in ("latest", "nightly"):
+        # moving tag: try <name>-<version>-... / <name>_<version>.ipa patterns
+        stem = re.sub(r"\.ipa$", "", asset_name, flags=re.I)
+        m = re.search(r"[-_](\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+\+[0-9a-f]+)?)(?:[-_]|$)", stem)
+        if m and not current_version.startswith(m.group(1)):
+            return m.group(1)
+        return current_version
+    v = tag[1:] if tag.startswith("v") and len(tag) > 1 and tag[1].isdigit() else tag
+    v = re.sub(r"-release$", "", v)
+    if not v[:1].isdigit():
+        # tag carries a name prefix (e.g. ios-jit-128.9955): take the
+        # dotted-version part; if there is none, keep the current version
+        m = re.search(r"(\d+(?:\.\d+)+(?:[-+][0-9A-Za-z.-]+)?)", v)
+        return m.group(1) if m else current_version
+    return v
+
+
+def numeric_version(v):
+    m = re.match(r"^(\d+(?:\.\d+)*)", v)
+    return tuple(int(x) for x in m.group(1).split(".")) if m else None
 
 
 def main():
@@ -122,9 +133,14 @@ def main():
         if not m:
             skipped.append((name, "downloadURL is not a GitHub release URL"))
             continue
-        owner, repo, _tag, cur_file = m.groups()
+        owner, repo, cur_tag, cur_file = m.groups()
         try:
-            release = api(f"/repos/{owner}/{repo}/releases/latest")
+            if cur_tag in ("latest", "nightly"):
+                # moving-tag channel: track that tag's release, not the
+                # repository's latest stable release
+                release = api(f"/repos/{owner}/{repo}/releases/tags/{cur_tag}")
+            else:
+                release = api(f"/repos/{owner}/{repo}/releases/latest")
         except urllib.error.HTTPError as e:
             skipped.append((name, f"latest release lookup HTTP {e.code}"))
             continue
@@ -136,6 +152,12 @@ def main():
             skipped.append((name, why))
             continue
         version = version_from(release["tag_name"], asset["name"], app["version"])
+        if asset["browser_download_url"] == app["downloadURL"]:
+            version = app["version"]  # same file: keep the curated version string
+        new_num, cur_num = numeric_version(version), numeric_version(app["version"])
+        if new_num and cur_num and new_num < cur_num:
+            skipped.append((name, f"latest tag version {version} is older than {app['version']}"))
+            continue
         date = release.get("published_at") or app["versionDate"]
         url = asset["browser_download_url"]
         size = asset["size"]
