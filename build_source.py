@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Daily updater for the uaococ IPA SideStore source.
+
+Each app is tracked directly from its own GitHub repository's latest
+release (derived from the app's current downloadURL). Only the current
+version entry (versions[0] and its top-level mirrors) is rewritten in
+place; app order, descriptions, icons and news are preserved.
+
+IPA picking, in order:
+  1. exact same asset filename as the current download
+  2. SideStore variant of the same naming pattern
+  3. same naming pattern (version numbers / store tokens normalised)
+  4. the only IPA in the release
+  5. the most similar filename, if it clearly wins
+Otherwise the app is skipped and left unchanged.
+
+Version comes from the release tag (leading "v" stripped). For moving
+tags ("latest", "nightly") the version is parsed from the asset
+filename; if that fails the current version string is kept and only
+the file (URL/size/date) is refreshed.
+"""
+import difflib
+import json
+import os
+import re
+import sys
+import urllib.request
+import urllib.error
+from urllib.parse import unquote
+
+SOURCE_NAME = "uaococ IPA"
+SOURCE_IDENTIFIER = "com.uaococ.app.source"
+SOURCE_DESCRIPTION = (
+    "uaococ 自行维护的 SideStore 订阅源（AltStore 格式）：每个应用直接从其 "
+    "GitHub 仓库的最新 release 拉取，有多个商店分包时取 SideStore 版，"
+    "不再依赖其他订阅源。每天自动检查更新。"
+)
+SOURCE_ICON = "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icon.jpg"
+SOURCE_WEBSITE = "https://github.com/uaococ/Sidestore-source"
+
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+URL_RE = re.compile(
+    r"^https://github\.com/([^/]+)/([^/]+)/releases/download/([^/]+)/(.+)$")
+STORE_TOKENS = ("sidestore", "altstore", "github")
+
+
+def api(path):
+    req = urllib.request.Request("https://api.github.com" + path)
+    req.add_header("Accept", "application/vnd.github+json")
+    req.add_header("X-GitHub-Api-Version", "2022-11-28")
+    if TOKEN:
+        req.add_header("Authorization", "Bearer " + TOKEN)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
+
+
+def pattern(name):
+    """Normalise a filename for pattern comparison."""
+    s = unquote(name).lower()
+    for tok in STORE_TOKENS:
+        s = s.replace(tok, "@store@")
+    s = re.sub(r"\d+(?:[._+-]\d+)*", "@ver@", s)
+    s = re.sub(r"[0-9a-f]{7,40}", "@hash@", s)
+    return s
+
+
+def pick_asset(assets, current_file):
+    ipas = [a for a in assets if a["name"].lower().endswith(".ipa")]
+    if not ipas:
+        return None, "no IPA in latest release"
+    cur = unquote(current_file)
+    for a in ipas:
+        if unquote(a["name"]) == cur:
+            return a, "same filename"
+    cur_pat = pattern(cur)
+    same_pat = [a for a in ipas if pattern(a["name"]) == cur_pat]
+    if same_pat:
+        for a in same_pat:
+            if "sidestore" in a["name"].lower():
+                return a, "SideStore variant"
+        if len(same_pat) == 1:
+            return same_pat[0], "same pattern"
+        # several same-pattern non-SideStore variants: fall through to similarity
+    if len(ipas) == 1:
+        return ipas[0], "only IPA"
+    scored = sorted(
+        ((difflib.SequenceMatcher(None, cur_pat, pattern(a["name"])).ratio(), a)
+         for a in ipas),
+        key=lambda t: t[0], reverse=True)
+    if scored[0][0] >= 0.6 and scored[0][0] - scored[1][0] >= 0.08:
+        return scored[0][1], "most similar"
+    return None, "multiple IPAs, no clear match"
+
+
+def version_from(tag, asset_name, current_version):
+    if tag not in ("latest", "nightly"):
+        v = tag[1:] if tag.startswith("v") and len(tag) > 1 and tag[1].isdigit() else tag
+        return v
+    # moving tag: try <name>-<version>-... / <name>_<version>.ipa patterns
+    stem = re.sub(r"\.ipa$", "", asset_name, flags=re.I)
+    m = re.search(r"[-_](\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+\+[0-9a-f]+)?)(?:[-_]|$)", stem)
+    if m:
+        return m.group(1)
+    return current_version
+
+
+def main():
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "apps.json")
+    with open(path, encoding="utf-8") as f:
+        source = json.load(f)
+
+    source["name"] = SOURCE_NAME
+    source["identifier"] = SOURCE_IDENTIFIER
+    source["description"] = SOURCE_DESCRIPTION
+    source["iconURL"] = SOURCE_ICON
+    source["website"] = SOURCE_WEBSITE
+
+    updated, unchanged, skipped = [], [], []
+    for app in source["apps"]:
+        name = app["name"]
+        m = URL_RE.match(app.get("downloadURL", ""))
+        if not m:
+            skipped.append((name, "downloadURL is not a GitHub release URL"))
+            continue
+        owner, repo, _tag, cur_file = m.groups()
+        try:
+            release = api(f"/repos/{owner}/{repo}/releases/latest")
+        except urllib.error.HTTPError as e:
+            skipped.append((name, f"latest release lookup HTTP {e.code}"))
+            continue
+        except Exception as e:  # network etc.: leave the app untouched
+            skipped.append((name, f"latest release lookup failed: {e}"))
+            continue
+        asset, why = pick_asset(release.get("assets", []), cur_file)
+        if asset is None:
+            skipped.append((name, why))
+            continue
+        version = version_from(release["tag_name"], asset["name"], app["version"])
+        date = release.get("published_at") or app["versionDate"]
+        url = asset["browser_download_url"]
+        size = asset["size"]
+        if (version == app["version"] and url == app["downloadURL"]
+                and size == app["size"]):
+            unchanged.append(name)
+            continue
+        cur = app["versions"][0]
+        cur["version"] = version
+        cur["date"] = date
+        cur["downloadURL"] = url
+        cur["size"] = size
+        app["version"] = version
+        app["versionDate"] = date
+        app["downloadURL"] = url
+        app["size"] = size
+        updated.append((name, version, why))
+
+    # stable top-level key order
+    ordered = {}
+    for key in ("name", "identifier", "subtitle", "description",
+                "iconURL", "website", "apps", "news"):
+        if key in source:
+            ordered[key] = source[key]
+    for key, value in source.items():
+        ordered.setdefault(key, value)
+
+    text = json.dumps(ordered, ensure_ascii=False, indent=2) + "\n"
+    with open(path, encoding="utf-8") as f:
+        old = f.read()
+    if text != old:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+        print("apps.json rewritten")
+    else:
+        print("apps.json unchanged")
+
+    print(f"updated {len(updated)}, unchanged {len(unchanged)}, skipped {len(skipped)}")
+    for name, version, why in updated:
+        print(f"  updated: {name} -> {version} ({why})")
+    for name, why in skipped:
+        print(f"  skipped: {name} ({why})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
