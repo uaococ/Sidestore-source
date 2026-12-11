@@ -1109,7 +1109,7 @@
     },
     {
       "name": "Gestalt",
-      "bundleIdentifier": "com.ucoooa.Gestalt",
+      "bundleIdentifier": "com.uaococ.Gestalt",
       "developerName": "uaococ",
       "subtitle": "精简版 iOS / iPadOS MobileGestalt 配置工具",
       "localizedDescription": "Gestalt v1.0.0 — 首个正式版本。\r\n\r\n- 精简版 MobileGestalt 配置工具\r\n- 真机生效核验：原机备份、当前配置、MGCopyAnswer 真机值三源对比\r\n- 地区与功能准入：目标地区（美国 / 日本 / 台湾 / 香港 / 新加坡 / 英国 / 德国）、修改模式、监管型号\r\n- 双备份 + 一键恢复（SHA-256 校验）\r\n- 支持 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1；27.3 beta 2 已封堵 worse_query\r\n\r\n未签名 IPA，需自行签名后通过 AltStore / SideStore / LiveContainer 安装。",
