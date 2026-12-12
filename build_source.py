@@ -38,6 +38,20 @@ SOURCE_DESCRIPTION = (
 SOURCE_ICON = "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icon.jpg"
 SOURCE_WEBSITE = "https://github.com/uaococ/Sidestore-source"
 
+GH_PROXY_RE = re.compile(r"https://gh-proxy\.(?:com|org)/")
+
+
+def strip_gh_proxy(obj):
+    """Remove gh-proxy prefixes everywhere (Tina's rule: direct links only)."""
+    if isinstance(obj, str):
+        return GH_PROXY_RE.sub("", obj)
+    if isinstance(obj, list):
+        return [strip_gh_proxy(v) for v in obj]
+    if isinstance(obj, dict):
+        return {k: strip_gh_proxy(v) for k, v in obj.items()}
+    return obj
+
+
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 URL_RE = re.compile(
     r"^https://github\.com/([^/]+)/([^/]+)/releases/download/([^/]+)/(.+)$")
@@ -161,11 +175,13 @@ def main():
         date = release.get("published_at") or app["versionDate"]
         url = asset["browser_download_url"]
         size = asset["size"]
+        cur = app["versions"][0]
         if (version == app["version"] and url == app["downloadURL"]
-                and size == app["size"]):
+                and size == app["size"]
+                and version == cur["version"] and url == cur["downloadURL"]
+                and size == cur["size"] and date == cur["date"]):
             unchanged.append(name)
             continue
-        cur = app["versions"][0]
         cur["version"] = version
         cur["date"] = date
         cur["downloadURL"] = url
@@ -175,6 +191,8 @@ def main():
         app["downloadURL"] = url
         app["size"] = size
         updated.append((name, version, why))
+
+    source = strip_gh_proxy(source)
 
     # stable top-level key order
     ordered = {}
