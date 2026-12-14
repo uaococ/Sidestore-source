@@ -57,6 +57,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
     },
     {
+      "name": "Screenshots",
+      "bundleIdentifier": "com.apple.ScreenshotServicesService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Screenshots.png"
+    },
+    {
       "name": "Seekly",
       "bundleIdentifier": "cc.forserein.needseek",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Seekly.png"
