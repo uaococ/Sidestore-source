@@ -3,8 +3,8 @@
   "identifier": "com.uaococ.app.source",
   "subtitle": "全部应用直接从 GitHub 拉取，自行维护",
   "description": "uaococ 自行维护的 SideStore 订阅源（AltStore 格式）：每个应用直接从其 GitHub 仓库的最新 release 拉取，有多个商店分包时取 SideStore 版，不再依赖其他订阅源。每天自动检查更新。",
-  "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icon.jpg",
-  "website": "https://github.com/uaococ/Sidestore-source",
+  "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg",
+  "website": "https://github.com/uaococ/source",
   "apps": [
     {
       "name": "Account Atlas",
@@ -93,7 +93,7 @@
       "versions": [
         {
           "version": "3.0.5-20261214.25",
-          "date": "2026-12-14T15:05:40Z",
+          "date": "2026-12-12T11:40:24Z",
           "localizedDescription": "AirBeep 修改版：通话录音静音、自定义钱包卡面、自定义状态栏、自定义应用图标、自定义相机、注销设备、清除全部红点角标、沙盒 Token；只用 Token，备份存系统目录 airbeep-backups。未签名 IPA，需自行签名后安装。",
           "downloadURL": "https://github.com/uaococ/AirBeep/releases/download/latest/airbeep-v3.0.5-20261214.25-unsigned.ipa",
           "size": 603000,
@@ -102,7 +102,7 @@
         }
       ],
       "version": "3.0.5-20261214.25",
-      "versionDate": "2026-12-14T15:05:40Z",
+      "versionDate": "2026-12-12T11:40:24Z",
       "versionDescription": "AirBeep 修改版：通话录音静音、自定义钱包卡面、自定义状态栏、自定义应用图标、自定义相机、注销设备、清除全部红点角标、沙盒 Token；只用 Token，备份存系统目录 airbeep-backups。未签名 IPA，需自行签名后安装。",
       "downloadURL": "https://github.com/uaococ/AirBeep/releases/download/latest/airbeep-v3.0.5-20261214.25-unsigned.ipa",
       "size": 603000,
@@ -380,11 +380,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.1.1009",
-          "date": "2026-12-10T19:28:06Z",
+          "version": "0.1.1012",
+          "date": "2026-12-14T12:09:20Z",
           "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- **Native Metal Post-FX + `.cube` 3D LUT (opt-in, zero GPU cost when Off).**\n  - Single-pass Metal shader (**Settings › Graphics › Visual effects (Post-FX)**, game page **Display**, and live **in-game menu › Display**): **FXAA**, **CAS sharpening** (5-tap), soft **Bloom**, **Brightness / Contrast / Gamma**, **Vibrance**, hardware trilinear Adobe **`.cube` 3D LUT** (`2³`–`65³`), **CRT** scanlines/curvature, and **Vignette**, with built-in **Off / Crisp / Vivid / Cinema / CRT Retro / Noir / Custom** presets.\n  - Works across **Direct3D 9/10/11/12** (DXMT), **OpenGL (Zink / GLES)**, and all **Vulkan** backends (**MoltenVK**, **MoltenVK-patched**, and **KosmicKrisp** on Metal 4). Runs *after* upscalers (**MetalFX Spatial**, **Lossless Scaling**) and frame generators (**MetalFX FrameGen**, **VideoToolbox Frame Interpolation**, **Lossless Scaling FrameGen**) and stays completely off with zero extra Metal passes whenever presets/effects are disabled.\n- **Steam achievement icons.** Achievement lists now load each achievement's actual Steam icon (upgraded to HTTPS with CDN fallback and bounded disk thumbnail caching) instead of falling back to the generic medal placeholder.\n- **Streaming local mod imports (up to 1 GiB/file & 4 GiB/mod).** Removed the 32 MiB in-memory cap on local mod imports via streaming disk staging and ZIP64 support (`1 GiB` per file, `4 GiB` per mod / ZIP, `16,384` entries) so large texture and asset mods import cleanly without spiking memory.\n- **Performance HUD battery percentage (`Batt XX%`).** Layout **4 (Report)** and **Custom HUD › Heat and battery › Battery (%)** now label remaining device battery as `Batt XX%` (amber under 20%, red at or below 10%) and guard `UIDevice` battery monitoring so the reading stays visible alongside other telemetry.\n\n## New features & interface fixes\n\n- **Fast permanent folder deletion inside `drive_c`.** Games copied directly into `wine/drive_c` from a computer can now be permanently deleted from the game's page or **Settings › Storage**, without going through the iOS Files app. System folders, saves, external drives and store roots remain protected.\n- **Windows Desktop customization.** Rename the Windows Desktop entry, pick a custom cover image, and add `.exe` or `.bat` shortcuts from Desktop options (**Add to Windows Desktop**).\n- **Arcade theme sync.** On first launch, Arcade automatically follows iOS Dark/Light appearance until you pick a different theme.\n- **External display / TV mode on iOS 27.** Registers `UISceneAccessory.externalNonInteractive` so external displays work properly on iOS 27.\n- **Touch controls.** Fixed an issue where \"tap to hold\" could cancel early, and synced touch preset changes cleanly with Settings.\n- **External storage.** Fixed relative path traversal in `GameMover` when moving games across symlinked storage roots.\n- **Smoother Steam downloads.** Moved `DepotDownloader`'s chunk loop off the main actor, switched progress ticks to incremental updates, and cached Auto-Tune and compatibility lookups so the interface stays responsive while downloading large games.\n- **Live logs & privacy scrubbing.** Strict `/api/log` path matching with optional Keychain key persistence and reset in Settings, plus expanded log scrubbing for GitHub tokens, `Bearer` headers and credential key-value pairs.\n- **Library scan & Dock crash reporting.** Add-a-game and library folder scans now ",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-          "size": 239668237,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+          "size": 240217760,
           "minOSVersion": "18.0"
         },
         {
@@ -404,11 +404,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.1009",
-      "versionDate": "2026-12-10T19:28:06Z",
+      "version": "0.1.1012",
+      "versionDate": "2026-12-14T12:09:20Z",
       "versionDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- **Native Metal Post-FX + `.cube` 3D LUT (opt-in, zero GPU cost when Off).**\n  - Single-pass Metal shader (**Settings › Graphics › Visual effects (Post-FX)**, game page **Display**, and live **in-game menu › Display**): **FXAA**, **CAS sharpening** (5-tap), soft **Bloom**, **Brightness / Contrast / Gamma**, **Vibrance**, hardware trilinear Adobe **`.cube` 3D LUT** (`2³`–`65³`), **CRT** scanlines/curvature, and **Vignette**, with built-in **Off / Crisp / Vivid / Cinema / CRT Retro / Noir / Custom** presets.\n  - Works across **Direct3D 9/10/11/12** (DXMT), **OpenGL (Zink / GLES)**, and all **Vulkan** backends (**MoltenVK**, **MoltenVK-patched**, and **KosmicKrisp** on Metal 4). Runs *after* upscalers (**MetalFX Spatial**, **Lossless Scaling**) and frame generators (**MetalFX FrameGen**, **VideoToolbox Frame Interpolation**, **Lossless Scaling FrameGen**) and stays completely off with zero extra Metal passes whenever presets/effects are disabled.\n- **Steam achievement icons.** Achievement lists now load each achievement's actual Steam icon (upgraded to HTTPS with CDN fallback and bounded disk thumbnail caching) instead of falling back to the generic medal placeholder.\n- **Streaming local mod imports (up to 1 GiB/file & 4 GiB/mod).** Removed the 32 MiB in-memory cap on local mod imports via streaming disk staging and ZIP64 support (`1 GiB` per file, `4 GiB` per mod / ZIP, `16,384` entries) so large texture and asset mods import cleanly without spiking memory.\n- **Performance HUD battery percentage (`Batt XX%`).** Layout **4 (Report)** and **Custom HUD › Heat and battery › Battery (%)** now label remaining device battery as `Batt XX%` (amber under 20%, red at or below 10%) and guard `UIDevice` battery monitoring so the reading stays visible alongside other telemetry.\n\n## New features & interface fixes\n\n- **Fast permanent folder deletion inside `drive_c`.** Games copied directly into `wine/drive_c` from a computer can now be permanently deleted from the game's page or **Settings › Storage**, without going through the iOS Files app. System folders, saves, external drives and store roots remain protected.\n- **Windows Desktop customization.** Rename the Windows Desktop entry, pick a custom cover image, and add `.exe` or `.bat` shortcuts from Desktop options (**Add to Windows Desktop**).\n- **Arcade theme sync.** On first launch, Arcade automatically follows iOS Dark/Light appearance until you pick a different theme.\n- **External display / TV mode on iOS 27.** Registers `UISceneAccessory.externalNonInteractive` so external displays work properly on iOS 27.\n- **Touch controls.** Fixed an issue where \"tap to hold\" could cancel early, and synced touch preset changes cleanly with Settings.\n- **External storage.** Fixed relative path traversal in `GameMover` when moving games across symlinked storage roots.\n- **Smoother Steam downloads.** Moved `DepotDownloader`'s chunk loop off the main actor, switched progress ticks to incremental updates, and cached Auto-Tune and compatibility lookups so the interface stays responsive while downloading large games.\n- **Live logs & privacy scrubbing.** Strict `/api/log` path matching with optional Keychain key persistence and reset in Settings, plus expanded log scrubbing for GitHub tokens, `Bearer` headers and credential key-value pairs.\n- **Library scan & Dock crash reporting.** Add-a-game and library folder scans now ",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
-      "size": 239668237,
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
+      "size": 240217760,
       "minOSVersion": "18.0"
     },
     {
@@ -488,11 +488,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.1.3",
-          "date": "2026-12-06T05:42:29Z",
+          "version": "3.1.4",
+          "date": "2026-12-14T03:13:46Z",
           "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-          "size": 28853719,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
           "minOSVersion": "15.0"
         },
         {
@@ -504,11 +504,11 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.1.3",
-      "versionDate": "2026-12-06T05:42:29Z",
+      "version": "3.1.4",
+      "versionDate": "2026-12-14T03:13:46Z",
       "versionDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-      "size": 28853719,
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+      "size": 29177806,
       "minOSVersion": "15.0"
     },
     {
@@ -716,11 +716,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.6",
-          "date": "2026-12-12T19:46:02Z",
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
           "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需返回重新选择平台；保存账号期间暂不能切换或关闭。\r\n- 重构音乐库顶部账号区：缩小头像，左侧为已登录平台的头像堆叠（点按或左右滑动切换），右侧依次显示平台单色图标、当前平台用户名，以及云盘、最近、下载与更多四个圆形图标按钮；头像与右侧信息上下对齐。\r\n- 平台图标统一为单色样式并跟随文字颜色；封面左上角的平台角标按官方位置与比例随封面大小缩放。\r\n- 多个自定义音源改为同时查找：仍优先使用列表中靠前的音源，靠前的音源 8 秒内没有结果时，直接使用已找到的音源，不再逐个等待。\r\n- Mac 播放与预加载改为先查缓存：已缓存且音质满足设置的歌曲直接播放，不再先请求平台或自定义音源；联网但所有音源都无法播放时，改为播放已有的缓存。\r\n- 底部标签栏与侧边栏的「我的」「账户」更名为「音乐库」并使用新图标，「探索」改用指南针图标；侧边栏图标默认为黑白色、选中时为红色，与 iPhone 底部标签栏一致。\r\n- 侧边栏账号切换弹层改为与设置页账号卡片一致的渐变风格。\r\n- 搜索无需登录：搜索结果页始终包含全部五个平台的「综合」结果与各平台分页，不再受账号启用状态影响；搜索结果中的歌曲、歌手与专辑不再显示平台图标，仍可在右键或长按菜单中切换平台。\r\n- 横向滚动的歌曲列表在首页、歌手热门歌曲、专辑、搜索结果与听歌排行中统一列宽。\r\n- 歌单、专辑、每日推荐、最近播放、云盘与已下载页面的按钮与列表间距收紧；搜索结果改用更紧凑的行高。\r\n- 更多菜单中的排序方式统一为二级菜单。\r\n- 播放时歌词时钟不再在每次刷新时完整比对整份歌词，播放进度时间标签改用更轻量的格式化，减少播放页主线程占用；移除多处未使用的代码与图片资源。\r\n- 降低 Mac 播放时的 CPU 占用：播放进度条按进度实际移动的速度刷新，不再让整个窗口每帧重新布局（播放时停留在首页约从 12% 降到 2%）；播放页尺寸计算不再每帧遍历整个视图树，逐字歌词改用 8 位绘制缓冲，播放页主线程占用约降至原来的三分之一。",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-          "size": 11041413,
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
           "minOSVersion": "16.0"
         },
         {
@@ -732,11 +732,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.6",
-      "versionDate": "2026-12-12T19:46:02Z",
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T03:56:52Z",
       "versionDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需返回重新选择平台；保存账号期间暂不能切换或关闭。\r\n- 重构音乐库顶部账号区：缩小头像，左侧为已登录平台的头像堆叠（点按或左右滑动切换），右侧依次显示平台单色图标、当前平台用户名，以及云盘、最近、下载与更多四个圆形图标按钮；头像与右侧信息上下对齐。\r\n- 平台图标统一为单色样式并跟随文字颜色；封面左上角的平台角标按官方位置与比例随封面大小缩放。\r\n- 多个自定义音源改为同时查找：仍优先使用列表中靠前的音源，靠前的音源 8 秒内没有结果时，直接使用已找到的音源，不再逐个等待。\r\n- Mac 播放与预加载改为先查缓存：已缓存且音质满足设置的歌曲直接播放，不再先请求平台或自定义音源；联网但所有音源都无法播放时，改为播放已有的缓存。\r\n- 底部标签栏与侧边栏的「我的」「账户」更名为「音乐库」并使用新图标，「探索」改用指南针图标；侧边栏图标默认为黑白色、选中时为红色，与 iPhone 底部标签栏一致。\r\n- 侧边栏账号切换弹层改为与设置页账号卡片一致的渐变风格。\r\n- 搜索无需登录：搜索结果页始终包含全部五个平台的「综合」结果与各平台分页，不再受账号启用状态影响；搜索结果中的歌曲、歌手与专辑不再显示平台图标，仍可在右键或长按菜单中切换平台。\r\n- 横向滚动的歌曲列表在首页、歌手热门歌曲、专辑、搜索结果与听歌排行中统一列宽。\r\n- 歌单、专辑、每日推荐、最近播放、云盘与已下载页面的按钮与列表间距收紧；搜索结果改用更紧凑的行高。\r\n- 更多菜单中的排序方式统一为二级菜单。\r\n- 播放时歌词时钟不再在每次刷新时完整比对整份歌词，播放进度时间标签改用更轻量的格式化，减少播放页主线程占用；移除多处未使用的代码与图片资源。\r\n- 降低 Mac 播放时的 CPU 占用：播放进度条按进度实际移动的速度刷新，不再让整个窗口每帧重新布局（播放时停留在首页约从 12% 降到 2%）；播放页尺寸计算不再每帧遍历整个视图树，逐字歌词改用 8 位绘制缓冲，播放页主线程占用约降至原来的三分之一。",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-      "size": 11041413,
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
       "minOSVersion": "16.0"
     },
     {
@@ -1326,7 +1326,7 @@
       "versions": [
         {
           "version": "1.1-20261214.3",
-          "date": "2026-12-14T11:42:00Z",
+          "date": "2026-12-14T11:41:15Z",
           "localizedDescription": "修改版：打开自动恢复已激活状态（令牌验证通过才显示）、删除 Credits、钥匙图标、复制反馈（浅色气泡+震动）、中文提示、Active 一行靠右。未签名 IPA，需用带 Siri 权限的证书签名，Bundle ID 改成与证书一致。",
           "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.3/hotd0g-1.1-20261214.3.ipa",
           "size": 86111,
@@ -1335,7 +1335,7 @@
         }
       ],
       "version": "1.1-20261214.3",
-      "versionDate": "2026-12-14T11:42:00Z",
+      "versionDate": "2026-12-14T11:41:15Z",
       "versionDescription": "修改版：打开自动恢复已激活状态（令牌验证通过才显示）、删除 Credits、钥匙图标、复制反馈（浅色气泡+震动）、中文提示、Active 一行靠右。未签名 IPA，需用带 Siri 权限的证书签名，Bundle ID 改成与证书一致。",
       "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.3/hotd0g-1.1-20261214.3.ipa",
       "size": 86111,
@@ -1528,11 +1528,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.28",
-          "date": "2026-12-13T15:56:56Z",
+          "version": "1.0.31",
+          "date": "2026-12-14T14:34:02Z",
           "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "size": 61604786,
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+          "size": 62518426,
           "minOSVersion": "16.0",
           "buildVersion": "12"
         },
@@ -1573,11 +1573,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.28",
-      "versionDate": "2026-12-13T15:56:56Z",
+      "version": "1.0.31",
+      "versionDate": "2026-12-14T14:34:02Z",
       "versionDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-      "size": 61604786,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+      "size": 62518426,
       "minOSVersion": "16.0"
     },
     {
@@ -1721,11 +1721,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.76",
-          "date": "2026-12-13T19:53:10Z",
+          "version": "1.0.77",
+          "date": "2026-12-14T04:53:17Z",
           "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-          "size": 39294017,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+          "size": 39887499,
           "minOSVersion": "17.0"
         },
         {
@@ -1769,11 +1769,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.76",
-      "versionDate": "2026-12-13T19:53:10Z",
+      "version": "1.0.77",
+      "versionDate": "2026-12-14T04:53:17Z",
       "versionDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-      "size": 39294017,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+      "size": 39887499,
       "minOSVersion": "17.0"
     },
     {
@@ -3092,11 +3092,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.71",
-          "date": "2026-12-13T16:35:50Z",
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-          "size": 3893984,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
           "minOSVersion": "26.0"
         },
         {
@@ -3410,11 +3410,11 @@
         ],
         "privacy": {}
       },
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T16:35:50Z",
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T12:59:46Z",
       "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-      "size": 3893984,
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "size": 3983302,
       "minOSVersion": "26.0"
     },
     {
