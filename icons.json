@@ -242,6 +242,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
     },
     {
+      "name": "DemoApp",
+      "bundleIdentifier": "com.apple.DemoApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DemoApp.png"
+    },
+    {
       "name": "DiagnosticsService",
       "bundleIdentifier": "com.apple.DiagnosticsService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DiagnosticsService.png"
@@ -370,6 +375,11 @@
       "name": "InCallService (Phone)",
       "bundleIdentifier": "com.apple.InCallService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Phone.png"
+    },
+    {
+      "name": "InputUI",
+      "bundleIdentifier": "com.apple.InputUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/InputUI.png"
     },
     {
       "name": "iPadn",
