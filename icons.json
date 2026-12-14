@@ -97,6 +97,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LocalDevVPN.png"
     },
     {
+      "name": "MailCompositionService (Mail)",
+      "bundleIdentifier": "com.apple.MailCompositionService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Mail.png"
+    },
+    {
       "name": "Minis",
       "bundleIdentifier": "com.openminis.app",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
@@ -105,11 +110,6 @@
       "name": "Muse",
       "bundleIdentifier": "com.facebook.hatch2",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Muse.png"
-    },
-    {
-      "name": "Ouro白",
-      "bundleIdentifier": "app.ouro.host",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
     },
     {
       "name": "replaykitangel (ReplayKit)",
@@ -170,6 +170,11 @@
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/X.png"
+    },
+    {
+      "name": "Ouro白",
+      "bundleIdentifier": "app.ouro.host",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
     },
     {
       "name": "看剧AI",
