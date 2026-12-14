@@ -282,6 +282,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-Activities.png"
     },
     {
+      "name": "WidgetRenderer-Snapshots",
+      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-Snapshots",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-Snapshots.png"
+    },
+    {
       "name": "wloc",
       "bundleIdentifier": "com.yu9191.wloc",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
