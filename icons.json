@@ -82,6 +82,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppSSOUIService.png"
     },
     {
+      "name": "AskPermissionUI",
+      "bundleIdentifier": "com.apple.AskPermissionUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AskPermissionUI.png"
+    },
+    {
       "name": "AuthKitUIService (Apple ID)",
       "bundleIdentifier": "com.apple.AuthKitUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
