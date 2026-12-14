@@ -162,6 +162,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
     },
     {
+      "name": "GameCenterRemoteAlert",
+      "bundleIdentifier": "com.apple.GameCenterRemoteAlert",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameCenterRemoteAlert.png"
+    },
+    {
       "name": "GameCenterUIService",
       "bundleIdentifier": "com.apple.gamecenter.GameCenterUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameCenterUIService.png"
