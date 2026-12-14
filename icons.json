@@ -222,6 +222,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
     },
     {
+      "name": "Restrictions",
+      "bundleIdentifier": "com.apple.appManagedFeatures.Restrictions",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Restrictions.png"
+    },
+    {
       "name": "Ruby",
       "bundleIdentifier": "com.example.RubyReel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
