@@ -237,6 +237,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DocumentManagerDockFolder.png"
     },
     {
+      "name": "EyeReliefUI",
+      "bundleIdentifier": "com.apple.EyeReliefUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/EyeReliefUI.png"
+    },
+    {
       "name": "FamilyExtensionHost",
       "bundleIdentifier": "com.apple.FamilyExtensionHost",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FamilyExtensionHost.png"
