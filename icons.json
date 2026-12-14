@@ -137,6 +137,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
     },
     {
+      "name": "StoreKitUISceneService (App Store)",
+      "bundleIdentifier": "com.apple.StoreKitUISceneService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
+    },
+    {
       "name": "Web (Safari)",
       "bundleIdentifier": "com.apple.webapp",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
