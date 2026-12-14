@@ -47,6 +47,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
     },
     {
+      "name": "AutoFillSuggestions",
+      "bundleIdentifier": "com.apple.AutoFillSuggestions",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AutoFillSuggestions.png"
+    },
+    {
       "name": "BrowserKitViewService (Safari)",
       "bundleIdentifier": "com.apple.BrowserKitViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
