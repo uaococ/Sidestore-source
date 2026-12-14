@@ -67,6 +67,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
     },
     {
+      "name": "BusinessActionSheet",
+      "bundleIdentifier": "com.apple.BusinessActionSheet",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BusinessActionSheet.png"
+    },
+    {
       "name": "CameraOverlayAngel (Camera)",
       "bundleIdentifier": "com.apple.CameraOverlayAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Camera.png"
@@ -332,6 +337,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-Activities.png"
     },
     {
+      "name": "WidgetRenderer-CarPlay",
+      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-CarPlay",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-CarPlay.png"
+    },
+    {
       "name": "WidgetRenderer-Snapshots",
       "bundleIdentifier": "com.apple.chrono.WidgetRenderer-Snapshots",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-Snapshots.png"
@@ -365,11 +375,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "WidgetRenderer-CarPlay",
-      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-CarPlay",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-CarPlay.png"
     }
   ]
 }
