@@ -122,11 +122,6 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp"
     },
     {
-      "name": "Apollo for Reddit - GLASS",
-      "bundleIdentifier": "com.christianselig.Apollo",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp"
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp"
@@ -275,11 +270,6 @@
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp"
-    },
-    {
-      "name": "BiliSponsorBlock",
-      "bundleIdentifier": "tv.danmaku.bilianime",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp"
     },
     {
       "name": "BitChord",
@@ -1192,11 +1182,6 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/MXUIService.png"
     },
     {
-      "name": "NeoFreeBird",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp"
-    },
-    {
       "name": "NetworkEndpointPickerUI",
       "bundleIdentifier": "com.apple.NetworkEndpointPickerUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/NetworkEndpointPickerUI.png"
@@ -1767,11 +1752,6 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp"
     },
     {
-      "name": "Unbound",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp"
-    },
-    {
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp"
@@ -1915,11 +1895,6 @@
       "name": "Xcode Previews",
       "bundleIdentifier": "com.apple.PreviewShell",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Preview.png"
-    },
-    {
-      "name": "YouProEXTRA",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp"
     },
     {
       "name": "ZFeed",
