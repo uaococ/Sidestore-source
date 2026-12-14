@@ -182,6 +182,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Home.png"
     },
     {
+      "name": "HomeCaptiveViewService (Home)",
+      "bundleIdentifier": "com.apple.HomeCaptiveViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Home.png"
+    },
+    {
       "name": "hotd0g",
       "matchName": "hotd0g",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/hotd0g.png"
