@@ -47,6 +47,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ApplePay.png"
     },
     {
+      "name": "AppleCashStickerPackHost",
+      "bundleIdentifier": "com.apple.AppleCashStickerPackHost",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppleCashStickerPackHost.png"
+    },
+    {
       "name": "AppleIDSetupUIService (Apple ID)",
       "bundleIdentifier": "com.apple.AppleIDSetupUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
