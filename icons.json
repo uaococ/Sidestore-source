@@ -97,6 +97,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AskPermissionUI.png"
     },
     {
+      "name": "AskToUIHost",
+      "bundleIdentifier": "com.apple.AskToUIHost",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AskToUIHost.png"
+    },
+    {
       "name": "AuthKitUIService (Apple ID)",
       "bundleIdentifier": "com.apple.AuthKitUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
@@ -145,6 +150,11 @@
       "name": "CarPlayWallpaper",
       "bundleIdentifier": "com.apple.CarPlayWallpaper",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlayWallpaper.png"
+    },
+    {
+      "name": "CBRemoteSetup",
+      "bundleIdentifier": "com.apple.CBRemoteSetup",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CBRemoteSetup.png"
     },
     {
       "name": "cilicili",
@@ -427,6 +437,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
     },
     {
+      "name": "PCViewService",
+      "bundleIdentifier": "com.apple.PCViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PCViewService.png"
+    },
+    {
       "name": "PDUIApp (Privacy Disclosure)",
       "bundleIdentifier": "com.apple.PDUIApp",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PDUIApp.png"
@@ -605,6 +620,11 @@
       "name": "TDGSharingViewService",
       "bundleIdentifier": "com.apple.TDGSharingViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TDGSharing.png"
+    },
+    {
+      "name": "VSViewService",
+      "bundleIdentifier": "com.apple.VSViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/VSViewService.png"
     },
     {
       "name": "Web (Safari)",
