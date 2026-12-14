@@ -17,6 +17,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccessorySetupUI.png"
     },
     {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp"
+    },
+    {
       "name": "AccountAuthenticationDialog",
       "bundleIdentifier": "com.apple.AccountAuthenticationDialog",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccountAuthenticationDialog.png"
@@ -27,9 +32,19 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ActivityMessagesApp.png"
     },
     {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp"
+    },
+    {
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirBeep.png"
+    },
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp"
     },
     {
       "name": "AirDropUI (AirDrop)",
@@ -40,6 +55,11 @@
       "name": "ALink Apps+",
       "bundleIdentifier": "com.pcgger.alink.apps.plus",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ALinkAppsPlus.png"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png"
     },
     {
       "name": "AltStore Classic",
@@ -55,6 +75,21 @@
       "name": "AMSUIAuthenticationViewService",
       "bundleIdentifier": "com.apple.AMSUIAuthenticationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AMSUIAuthentication.png"
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png"
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp"
+    },
+    {
+      "name": "Apollo for Reddit - GLASS",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp"
     },
     {
       "name": "AppDeletionUIHost",
@@ -92,6 +127,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppSSOUIService.png"
     },
     {
+      "name": "ARMSX2",
+      "bundleIdentifier": "com.armsx2.ios",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp"
+    },
+    {
       "name": "AskPermissionUI",
       "bundleIdentifier": "com.apple.AskPermissionUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AskPermissionUI.png"
@@ -100,6 +140,11 @@
       "name": "AskToUIHost",
       "bundleIdentifier": "com.apple.AskToUIHost",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AskToUIHost.png"
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp"
     },
     {
       "name": "AuthKitUIService (Apple ID)",
@@ -132,6 +177,26 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BacklinkIndicator.png"
     },
     {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp"
+    },
+    {
+      "name": "BiliSponsorBlock",
+      "bundleIdentifier": "tv.danmaku.bilianime",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp"
+    },
+    {
+      "name": "BitChord",
+      "bundleIdentifier": "com.music.bitchord",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp"
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp"
+    },
+    {
       "name": "BrowserKitViewService (Safari)",
       "bundleIdentifier": "com.apple.BrowserKitViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
@@ -150,6 +215,11 @@
       "name": "CameraOverlayAngel (Camera)",
       "bundleIdentifier": "com.apple.CameraOverlayAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Camera.png"
+    },
+    {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Camlo/main/PreviewIcon.png"
     },
     {
       "name": "CarPlaySetupApp",
@@ -172,6 +242,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CBRemoteSetup.png"
     },
     {
+      "name": "Chance",
+      "bundleIdentifier": "com.moffatman.chan",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
@@ -185,6 +260,11 @@
       "name": "CloudKit ShareBear",
       "bundleIdentifier": "com.apple.CloudKit.ShareBear",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CloudKitShareBear.png"
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp"
     },
     {
       "name": "CMViewSrvc",
@@ -237,6 +317,16 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CTNotifyUIService.png"
     },
     {
+      "name": "D2R Mobile",
+      "bundleIdentifier": "org.d2rmobile.app",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp"
+    },
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp"
+    },
+    {
       "name": "DDActionsService",
       "bundleIdentifier": "com.apple.datadetectors.DDActionsService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
@@ -267,6 +357,31 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DocumentManagerDockFolder.png"
     },
     {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp"
+    },
+    {
+      "name": "Dusklight",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp"
+    },
+    {
+      "name": "Dylix",
+      "bundleIdentifier": "com.xuegao.theosmobilecompiler",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp"
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png"
+    },
+    {
       "name": "EyeReliefUI",
       "bundleIdentifier": "com.apple.EyeReliefUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/EyeReliefUI.png"
@@ -275,6 +390,11 @@
       "name": "FamilyExtensionHost",
       "bundleIdentifier": "com.apple.FamilyExtensionHost",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FamilyExtensionHost.png"
+    },
+    {
+      "name": "Fathom",
+      "bundleIdentifier": "app.fathom.emulator",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp"
     },
     {
       "name": "FCAuthenticationUI",
@@ -307,6 +427,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
     },
     {
+      "name": "Fladder",
+      "bundleIdentifier": "nl.jknaapen.fladder",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp"
+    },
+    {
       "name": "FMDMagSafeSetup",
       "bundleIdentifier": "com.apple.FMDMagSafeSetupRemoteUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FMDMagSafeSetup.png"
@@ -337,9 +462,29 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameOverlayUI.png"
     },
     {
+      "name": "Gestalt",
+      "bundleIdentifier": "com.uaococ.Gestalt",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Gestalt/main/PreviewIcon.png"
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp"
+    },
+    {
+      "name": "GlobalRefresh",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp"
+    },
+    {
       "name": "GuestUserHandoverSetup",
       "bundleIdentifier": "com.apple.GuestUserHandoverSetup",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GuestUserHandover.png"
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp"
     },
     {
       "name": "HashtagImages",
@@ -377,6 +522,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/hotd0g.png"
     },
     {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp"
+    },
+    {
       "name": "iMessageAppsViewService (Messages)",
       "bundleIdentifier": "com.apple.iMessageAppsViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iMessageApps.png"
@@ -397,9 +547,54 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iPadn.png"
     },
     {
+      "name": "iRAM+",
+      "bundleIdentifier": "novadev.iram-plus",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp"
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png"
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp"
+    },
+    {
       "name": "LCSign",
       "bundleIdentifier": "com.huami.LoadController",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LCSign.png"
+    },
+    {
+      "name": "LightNovelShelf",
+      "bundleIdentifier": "app.lightnovel.shelf",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp"
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp"
+    },
+    {
+      "name": "LinuxRunner",
+      "bundleIdentifier": "dev.linuxrunner.app",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp"
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp"
     },
     {
       "name": "LocalAuthenticationUIService (Face ID)",
@@ -412,6 +607,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LocalDevVPN.png"
     },
     {
+      "name": "LSX4",
+      "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp"
+    },
+    {
       "name": "MagnifierAngel (Magnifier)",
       "bundleIdentifier": "com.apple.accessibility.MagnifierAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MagnifierAngel.png"
@@ -420,6 +620,11 @@
       "name": "MailCompositionService (Mail)",
       "bundleIdentifier": "com.apple.MailCompositionService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Mail.png"
+    },
+    {
+      "name": "ManicEMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp"
     },
     {
       "name": "MBHelperApp",
@@ -437,6 +642,16 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MediaRemoteUIService.png"
     },
     {
+      "name": "Melee-PC",
+      "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp"
+    },
+    {
+      "name": "MeloX",
+      "bundleIdentifier": "moye.MeloX",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp"
+    },
+    {
       "name": "Messages Business",
       "bundleIdentifier": "com.apple.icloud.apps.messages.business",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MessagesBusiness.png"
@@ -447,9 +662,29 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
     },
     {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp"
+    },
+    {
       "name": "MobileReplayer",
       "bundleIdentifier": "com.apple.MobileReplayer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MobileReplayer.png"
+    },
+    {
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp"
+    },
+    {
+      "name": "Mornye",
+      "bundleIdentifier": "com.zarz.mornye",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "org.moviepilot.app",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp"
     },
     {
       "name": "MTLReplayer",
@@ -472,6 +707,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MXUIService.png"
     },
     {
+      "name": "NeoFreeBird",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp"
+    },
+    {
       "name": "NetworkEndpointPickerUI",
       "bundleIdentifier": "com.apple.NetworkEndpointPickerUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NetworkEndpointPickerUI.png"
@@ -485,6 +725,31 @@
       "name": "NFCUISceneService",
       "bundleIdentifier": "com.apple.NFCUISceneService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NFCUISceneService.png"
+    },
+    {
+      "name": "NusaNX",
+      "bundleIdentifier": "com.nusanx.studio",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp"
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp"
+    },
+    {
+      "name": "Open Screen Sharing",
+      "bundleIdentifier": "io.nekohasekai.screensharing",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp"
+    },
+    {
+      "name": "OpenParsec",
+      "bundleIdentifier": "com.aigch.OpenParsec",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp"
+    },
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp"
     },
     {
       "name": "Ouro白",
@@ -522,9 +787,19 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PeopleMessageService.png"
     },
     {
+      "name": "Photos Backup",
+      "bundleIdentifier": "com.g8row.photosbackup",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp"
+    },
+    {
       "name": "PhotosViewService (Photos)",
       "bundleIdentifier": "com.apple.PhotosViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp"
     },
     {
       "name": "ProximityReaderSceneUI",
@@ -542,9 +817,19 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PublicHealthRemoteUI.png"
     },
     {
+      "name": "PureLive",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp"
+    },
+    {
       "name": "RecoverDeviceUI",
       "bundleIdentifier": "com.apple.RecoverDeviceUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RecoverDeviceUI.png"
+    },
+    {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Reloc/main/docs/icon.png"
     },
     {
       "name": "RemoteAlerts",
@@ -567,14 +852,29 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
     },
     {
+      "name": "RepoPocket",
+      "bundleIdentifier": "com.wm0104.RepoPocket",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp"
+    },
+    {
       "name": "Restrictions",
       "bundleIdentifier": "com.apple.appManagedFeatures.Restrictions",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Restrictions.png"
     },
     {
+      "name": "Rich4Renew",
+      "bundleIdentifier": "pro.areu.rich4",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp"
+    },
+    {
       "name": "Ruby",
       "bundleIdentifier": "com.example.RubyReel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
+    },
+    {
+      "name": "Rush Hours",
+      "bundleIdentifier": "com.rushhours.app",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp"
     },
     {
       "name": "SafariViewService (Safari)",
@@ -632,9 +932,29 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Shortcuts.png"
     },
     {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png"
+    },
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png"
+    },
+    {
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore.SideStore",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
+    },
+    {
+      "name": "Silverphase",
+      "bundleIdentifier": "com.silverphase.editor",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp"
     },
     {
       "name": "SIMSetupUIBannerService",
@@ -657,6 +977,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SmartCard.png"
     },
     {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp"
+    },
+    {
       "name": "SpringBoardEducation",
       "bundleIdentifier": "com.apple.SpringBoardEducation",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SpringBoardEducation.png"
@@ -670,6 +995,11 @@
       "name": "Stickers",
       "bundleIdentifier": "com.apple.Stickers.UserGenerated",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp"
     },
     {
       "name": "StoreDemoViewService",
@@ -687,6 +1017,16 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SubcredentialUIService.png"
     },
     {
+      "name": "Swift C001APK",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp"
+    },
+    {
       "name": "SystemPaperViewService",
       "bundleIdentifier": "com.apple.SystemPaperViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SystemPaperViewService.png"
@@ -702,14 +1042,39 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TDGSharing.png"
     },
     {
+      "name": "TDrive",
+      "bundleIdentifier": "com.jeetraj.tdrive",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp"
+    },
+    {
       "name": "TVAccessViewService",
       "bundleIdentifier": "com.apple.TVAccessViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TVAccessViewService.png"
     },
     {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp"
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp"
+    },
+    {
       "name": "VoiceOverTouch",
       "bundleIdentifier": "com.apple.VoiceOverTouch",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/VoiceOverTouch.png"
+    },
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp"
     },
     {
       "name": "VSViewService",
@@ -772,6 +1137,21 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WorkoutRemoteViewService.png"
     },
     {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png"
+    },
+    {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp"
+    },
+    {
       "name": "WritingToolsUIService",
       "bundleIdentifier": "com.apple.WritingToolsUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WritingTools.png"
@@ -782,9 +1162,24 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/X.png"
     },
     {
+      "name": "YouProEXTRA",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp"
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp"
+    },
+    {
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp"
     }
   ]
 }
