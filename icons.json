@@ -72,6 +72,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ClipViewService.png"
     },
     {
+      "name": "CMViewSrvc",
+      "bundleIdentifier": "com.apple.CMViewSrvc",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CMViewSrvc.png"
+    },
+    {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
