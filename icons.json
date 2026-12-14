@@ -680,6 +680,16 @@
       "name": "BacklinkIndicator",
       "bundleIdentifier": "com.apple.BacklinkIndicator",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BacklinkIndicator.png"
+    },
+    {
+      "name": "AXUIViewService",
+      "bundleIdentifier": "com.apple.AXUIViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AXUIViewService.png"
+    },
+    {
+      "name": "CarPlaySetupApp",
+      "bundleIdentifier": "com.apple.CarPlaySetupApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlaySetupApp.png"
     }
   ]
 }
