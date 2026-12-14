@@ -82,6 +82,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUILimitedAccess.png"
     },
     {
+      "name": "CTNotifyUIService",
+      "bundleIdentifier": "com.apple.CTNotifyUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CTNotifyUIService.png"
+    },
+    {
       "name": "DDActionsService",
       "bundleIdentifier": "com.apple.datadetectors.DDActionsService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
