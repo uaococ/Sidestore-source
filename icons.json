@@ -352,6 +352,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HeadphoneProxService.png"
     },
     {
+      "name": "HealthENBuddy",
+      "bundleIdentifier": "com.apple.HealthENBuddy",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HealthENBuddy.png"
+    },
+    {
       "name": "HealthPrivacyService (Health)",
       "bundleIdentifier": "com.apple.HealthPrivacyService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HealthPrivacyService.png"
@@ -442,6 +447,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
     },
     {
+      "name": "MobileReplayer",
+      "bundleIdentifier": "com.apple.MobileReplayer",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MobileReplayer.png"
+    },
+    {
       "name": "MTLReplayer",
       "bundleIdentifier": "com.apple.MTLReplayer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MTLReplayer.png"
@@ -490,6 +500,11 @@
       "name": "PassbookUISceneService (Wallet)",
       "bundleIdentifier": "com.apple.PassbookUISceneService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
+    },
+    {
+      "name": "PASViewService",
+      "bundleIdentifier": "com.apple.PASViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PASViewService.png"
     },
     {
       "name": "PCViewService",
@@ -690,6 +705,11 @@
       "name": "TVAccessViewService",
       "bundleIdentifier": "com.apple.TVAccessViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TVAccessViewService.png"
+    },
+    {
+      "name": "VoiceOverTouch",
+      "bundleIdentifier": "com.apple.VoiceOverTouch",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/VoiceOverTouch.png"
     },
     {
       "name": "VSViewService",
