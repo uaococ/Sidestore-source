@@ -102,6 +102,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HashtagImages.png"
     },
     {
+      "name": "HealthPrivacyService (Health)",
+      "bundleIdentifier": "com.apple.HealthPrivacyService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HealthPrivacyService.png"
+    },
+    {
       "name": "hotd0g",
       "matchName": "hotd0g",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/hotd0g.png"
