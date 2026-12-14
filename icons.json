@@ -87,6 +87,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BusinessActionSheet.png"
     },
     {
+      "name": "BusinessChatViewService",
+      "bundleIdentifier": "com.apple.BusinessChatViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BusinessChatViewService.png"
+    },
+    {
       "name": "CameraOverlayAngel (Camera)",
       "bundleIdentifier": "com.apple.CameraOverlayAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Camera.png"
