@@ -197,6 +197,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FamilyExtensionHost.png"
     },
     {
+      "name": "FinanceUIService (Stocks)",
+      "bundleIdentifier": "com.apple.FinanceUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FinanceUIService.png"
+    },
+    {
       "name": "FindMyExtension (Find My)",
       "bundleIdentifier": "com.apple.icloud.FindMyDevice.FindMyExtensionContainer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
