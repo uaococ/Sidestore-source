@@ -187,6 +187,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HashtagImages.png"
     },
     {
+      "name": "HeadphoneProxService",
+      "bundleIdentifier": "com.apple.HeadphoneProxService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HeadphoneProxService.png"
+    },
+    {
       "name": "HealthPrivacyService (Health)",
       "bundleIdentifier": "com.apple.HealthPrivacyService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HealthPrivacyService.png"
@@ -380,6 +385,11 @@
       "name": "SIMSetupUIService",
       "bundleIdentifier": "com.apple.SIMSetupUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
+    },
+    {
+      "name": "SpringBoardEducation",
+      "bundleIdentifier": "com.apple.SpringBoardEducation",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SpringBoardEducation.png"
     },
     {
       "name": "StickerPickerService",
