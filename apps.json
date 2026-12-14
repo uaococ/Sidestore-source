@@ -1325,20 +1325,20 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1-20261214.2",
-          "date": "2026-12-14T09:13:24Z",
+          "version": "1.1-20261214.3",
+          "date": "2026-12-14T11:42:00Z",
           "localizedDescription": "修改版：打开自动恢复已激活状态（令牌验证通过才显示）、删除 Credits、钥匙图标、复制反馈（浅色气泡+震动）、中文提示、Active 一行靠右。未签名 IPA，需用带 Siri 权限的证书签名，Bundle ID 改成与证书一致。",
-          "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.2/hotd0g-1.1-20261214.2.ipa",
-          "size": 85614,
-          "buildVersion": "202612142",
+          "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.3/hotd0g-1.1-20261214.3.ipa",
+          "size": 86111,
+          "buildVersion": "202612143",
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.1-20261214.2",
-      "versionDate": "2026-12-14T09:13:24Z",
+      "version": "1.1-20261214.3",
+      "versionDate": "2026-12-14T11:42:00Z",
       "versionDescription": "修改版：打开自动恢复已激活状态（令牌验证通过才显示）、删除 Credits、钥匙图标、复制反馈（浅色气泡+震动）、中文提示、Active 一行靠右。未签名 IPA，需用带 Siri 权限的证书签名，Bundle ID 改成与证书一致。",
-      "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.2/hotd0g-1.1-20261214.2.ipa",
-      "size": 85614,
+      "downloadURL": "https://github.com/uaococ/blobswap/releases/download/v1.1-20261214.3/hotd0g-1.1-20261214.3.ipa",
+      "size": 86111,
       "minOSVersion": "17.0"
     },
     {
