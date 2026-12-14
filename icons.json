@@ -490,6 +490,16 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
+      "name": "StoreDemoViewService",
+      "bundleIdentifier": "com.apple.StoreDemoViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreDemoViewService.png"
+    },
+    {
+      "name": "SystemVoiceAssistant",
+      "bundleIdentifier": "com.apple.SystemVoiceAssistant",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SystemVoiceAssistant.png"
     }
   ]
 }
