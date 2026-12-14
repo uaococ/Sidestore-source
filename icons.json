@@ -177,6 +177,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DocumentManagerDockFolder.png"
     },
     {
+      "name": "FamilyExtensionHost",
+      "bundleIdentifier": "com.apple.FamilyExtensionHost",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FamilyExtensionHost.png"
+    },
+    {
       "name": "FindMyExtension (Find My)",
       "bundleIdentifier": "com.apple.icloud.FindMyDevice.FindMyExtensionContainer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
@@ -360,6 +365,11 @@
       "name": "RemoteAlerts",
       "bundleIdentifier": "com.apple.messages.RemoteAlerts",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RemoteAlerts.png"
+    },
+    {
+      "name": "RemoteiCloudQuotaUI",
+      "bundleIdentifier": "com.apple.RemoteiCloudQuotaUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RemoteiCloudQuotaUI.png"
     },
     {
       "name": "RemotePassUIService (Wallet)",
