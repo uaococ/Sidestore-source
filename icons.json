@@ -247,6 +247,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Muse.png"
     },
     {
+      "name": "NetworkEndpointPickerUI",
+      "bundleIdentifier": "com.apple.NetworkEndpointPickerUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NetworkEndpointPickerUI.png"
+    },
+    {
       "name": "Ouro白",
       "bundleIdentifier": "app.ouro.host",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
