@@ -27,6 +27,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iPadn.png"
     },
     {
+      "name": "看剧AI",
+      "bundleIdentifier": "com.h5.shell.aimovie.kanju",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
       "name": "LCSign",
       "bundleIdentifier": "com.huami.LoadController",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LCSign.png"
