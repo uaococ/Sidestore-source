@@ -402,6 +402,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
     },
     {
+      "name": "WorkoutRemoteViewService",
+      "bundleIdentifier": "com.apple.WorkoutRemoteViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WorkoutRemoteViewService.png"
+    },
+    {
       "name": "WritingToolsUIService",
       "bundleIdentifier": "com.apple.WritingToolsUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WritingTools.png"
