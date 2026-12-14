@@ -42,6 +42,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
     },
     {
+      "name": "CameraOverlayAngel (Camera)",
+      "bundleIdentifier": "com.apple.CameraOverlayAngel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Camera.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
