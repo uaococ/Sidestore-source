@@ -2384,31 +2384,6 @@
       "minOSVersion": "15.6"
     },
     {
-      "name": "Reloc",
-      "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "uaococ",
-      "subtitle": "iPhone 与 iPad 本机虚拟外设定位模拟工具",
-      "localizedDescription": "Reloc 的官方 GitHub Release 安装包。",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-12-11T08:02:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/uaococ/Reloc/releases/download/v1.0.7/Reloc_1.0.7.ipa",
-          "size": 4749498,
-          "buildVersion": "8",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.0.7",
-      "versionDate": "2026-12-11T08:02:50Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/uaococ/Reloc/releases/download/v1.0.7/Reloc_1.0.7.ipa",
-      "size": 4749498,
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Reloc/main/docs/icon.png",
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "RepoPocket",
       "bundleIdentifier": "com.wm0104.RepoPocket",
       "developerName": "wm0104",

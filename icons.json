@@ -1557,11 +1557,6 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/RecoverDeviceUI.png"
     },
     {
-      "name": "Reloc",
-      "bundleIdentifier": "dev.reloc.ios",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Reloc/main/docs/icon.png"
-    },
-    {
       "name": "Reminders",
       "bundleIdentifier": "com.apple.reminders",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Reminders.png"
@@ -2125,11 +2120,6 @@
       "name": "WidgetRenderer-WatchFaces",
       "bundleIdentifier": "com.apple.chrono.WidgetRenderer-WatchFaces",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/WidgetRenderer-WatchFaces.png"
-    },
-    {
-      "name": "wloc",
-      "bundleIdentifier": "com.yu9191.wloc",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/wloc.png"
     },
     {
       "name": "WorkoutRemoteViewService",
