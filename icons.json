@@ -552,6 +552,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
     },
     {
+      "name": "SleepLockScreen",
+      "bundleIdentifier": "com.apple.SleepLockScreen",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SleepLockScreen.png"
+    },
+    {
       "name": "Smart Card",
       "bundleIdentifier": "com.apple.ctkui",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SmartCard.png"
