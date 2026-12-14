@@ -395,6 +395,11 @@
       "name": "MagnifierAngel (Magnifier)",
       "bundleIdentifier": "com.apple.accessibility.MagnifierAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MagnifierAngel.png"
+    },
+    {
+      "name": "DockKitPairing",
+      "bundleIdentifier": "com.apple.dockkit.pairinguiservice",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DockKitPairing.png"
     }
   ]
 }
