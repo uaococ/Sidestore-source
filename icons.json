@@ -57,6 +57,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
     },
     {
+      "name": "ContactsUI LimitedAccess",
+      "bundleIdentifier": "com.apple.ContactsUI.LimitedAccessPromptView",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUILimitedAccess.png"
+    },
+    {
       "name": "DDActionsService",
       "bundleIdentifier": "com.apple.datadetectors.DDActionsService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
