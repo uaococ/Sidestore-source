@@ -52,6 +52,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LCSign.png"
     },
     {
+      "name": "LocalAuthenticationUIService (Face ID)",
+      "bundleIdentifier": "com.apple.LocalAuthenticationUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FaceID.png"
+    },
+    {
       "name": "LocalDevVPN",
       "bundleIdentifier": "com.jkcoxson.LocalDevVPN",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LocalDevVPN.png"
