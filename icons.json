@@ -52,6 +52,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
     },
     {
+      "name": "AuthorizationPromptService",
+      "bundleIdentifier": "com.apple.tcc.AuthorizationPromptService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthorizationPromptService.png"
+    },
+    {
       "name": "AutoFillSuggestions",
       "bundleIdentifier": "com.apple.AutoFillSuggestions",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AutoFillSuggestions.png"
@@ -115,6 +120,11 @@
       "name": "FindMyExtension (Find My)",
       "bundleIdentifier": "com.apple.icloud.FindMyDevice.FindMyExtensionContainer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
+    },
+    {
+      "name": "GameCenterUIService",
+      "bundleIdentifier": "com.apple.gamecenter.GameCenterUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameCenterUIService.png"
     },
     {
       "name": "GameOverlayUI",
@@ -332,6 +342,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-StandBy.png"
     },
     {
+      "name": "WidgetRenderer-WatchFaces",
+      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-WatchFaces",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-WatchFaces.png"
+    },
+    {
       "name": "wloc",
       "bundleIdentifier": "com.yu9191.wloc",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
@@ -350,16 +365,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "AuthorizationPromptService",
-      "bundleIdentifier": "com.apple.tcc.AuthorizationPromptService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthorizationPromptService.png"
-    },
-    {
-      "name": "GameCenterUIService",
-      "bundleIdentifier": "com.apple.gamecenter.GameCenterUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameCenterUIService.png"
     }
   ]
 }
