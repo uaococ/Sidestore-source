@@ -27,6 +27,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
     },
     {
+      "name": "InCallService (Phone)",
+      "bundleIdentifier": "com.apple.InCallService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Phone.png"
+    },
+    {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iPadn.png"
