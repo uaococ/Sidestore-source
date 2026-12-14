@@ -12,6 +12,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccessoryNotifications.png"
     },
     {
+      "name": "AccessorySetupUI",
+      "bundleIdentifier": "com.apple.AccessorySetupUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccessorySetupUI.png"
+    },
+    {
       "name": "AccountAuthenticationDialog",
       "bundleIdentifier": "com.apple.AccountAuthenticationDialog",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccountAuthenticationDialog.png"
@@ -92,6 +97,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AutoFillSuggestions.png"
     },
     {
+      "name": "AXRemoteViewService",
+      "bundleIdentifier": "com.apple.AXRemoteViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AXRemoteViewService.png"
+    },
+    {
       "name": "BrowserKitViewService (Safari)",
       "bundleIdentifier": "com.apple.BrowserKitViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
@@ -115,6 +125,11 @@
       "name": "CarPlaySplashScreen",
       "bundleIdentifier": "com.apple.CarPlaySplashScreen",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlaySplashScreen.png"
+    },
+    {
+      "name": "CarPlayWallpaper",
+      "bundleIdentifier": "com.apple.CarPlayWallpaper",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlayWallpaper.png"
     },
     {
       "name": "cilicili",
@@ -347,6 +362,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NewDeviceSetup.png"
     },
     {
+      "name": "NFCUISceneService",
+      "bundleIdentifier": "com.apple.NFCUISceneService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NFCUISceneService.png"
+    },
+    {
       "name": "Ouro白",
       "bundleIdentifier": "app.ouro.host",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
@@ -420,6 +440,11 @@
       "name": "Ruby",
       "bundleIdentifier": "com.example.RubyReel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
+    },
+    {
+      "name": "SafariViewService (Safari)",
+      "bundleIdentifier": "com.apple.SafariViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
     },
     {
       "name": "ScreenSharing Terms",
@@ -595,11 +620,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "AXRemoteViewService",
-      "bundleIdentifier": "com.apple.AXRemoteViewService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AXRemoteViewService.png"
     }
   ]
 }
