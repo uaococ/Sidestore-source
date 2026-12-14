@@ -332,6 +332,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
     },
     {
+      "name": "ProximityReaderUIService",
+      "bundleIdentifier": "com.apple.ProximityReaderUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReader.png"
+    },
+    {
       "name": "ProximityReaderSceneUI",
       "bundleIdentifier": "com.apple.ProximityReaderSceneUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReaderSceneUI.png"
