@@ -387,6 +387,16 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Muse.png"
     },
     {
+      "name": "MusicKit UI (Apple Music)",
+      "bundleIdentifier": "com.apple.MusicKit.UI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MusicKitUI.png"
+    },
+    {
+      "name": "MXUIService",
+      "bundleIdentifier": "com.apple.MXUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MXUIService.png"
+    },
+    {
       "name": "NetworkEndpointPickerUI",
       "bundleIdentifier": "com.apple.NetworkEndpointPickerUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NetworkEndpointPickerUI.png"
