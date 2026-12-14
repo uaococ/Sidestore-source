@@ -97,6 +97,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
     },
     {
+      "name": "replaykitangel (ReplayKit)",
+      "bundleIdentifier": "com.apple.replaykitangel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
+    },
+    {
       "name": "Ruby",
       "bundleIdentifier": "com.example.RubyReel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
