@@ -167,6 +167,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Sharing.png"
     },
     {
+      "name": "ShortcutsUI (Shortcuts)",
+      "bundleIdentifier": "com.apple.ShortcutsUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Shortcuts.png"
+    },
+    {
       "name": "SideStore",
       "bundleIdentifier": "com.SideStore.SideStore",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
