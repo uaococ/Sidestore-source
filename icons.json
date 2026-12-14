@@ -72,6 +72,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-PAL.png"
     },
     {
+      "name": "AMSEngagementViewService",
+      "bundleIdentifier": "com.apple.AMSEngagementViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AMSUIAuthentication.png"
+    },
+    {
       "name": "AMSUIAuthenticationViewService",
       "bundleIdentifier": "com.apple.AMSUIAuthenticationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AMSUIAuthentication.png"
