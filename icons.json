@@ -202,6 +202,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
     },
     {
+      "name": "StickerPickerService",
+      "bundleIdentifier": "com.apple.StickerKit.StickerPickerService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StickerPickerService.png"
+    },
+    {
       "name": "Stickers",
       "bundleIdentifier": "com.apple.Stickers.UserGenerated",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
