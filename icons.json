@@ -385,6 +385,11 @@
       "name": "CompassCalibrationViewService (Compass)",
       "bundleIdentifier": "com.apple.CompassCalibrationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompassCalibration.png"
+    },
+    {
+      "name": "FontPickerUIService",
+      "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
     }
   ]
 }
