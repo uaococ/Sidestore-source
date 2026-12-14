@@ -47,6 +47,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ApplePay.png"
     },
     {
+      "name": "AppleIDSetupUIService (Apple ID)",
+      "bundleIdentifier": "com.apple.AppleIDSetupUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
+    },
+    {
       "name": "AppProtectionUIHost",
       "bundleIdentifier": "com.apple.AppProtectionUIHost",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppProtectionUIHost.png"
@@ -257,6 +262,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NetworkEndpointPickerUI.png"
     },
     {
+      "name": "NewDeviceSetupUIService",
+      "bundleIdentifier": "com.apple.NewDeviceSetupUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NewDeviceSetup.png"
+    },
+    {
       "name": "Ouro白",
       "bundleIdentifier": "app.ouro.host",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
@@ -372,6 +382,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
     },
     {
+      "name": "SubcredentialUIService",
+      "bundleIdentifier": "com.apple.SubcredentialUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SubcredentialUIService.png"
+    },
+    {
       "name": "Web (Safari)",
       "bundleIdentifier": "com.apple.webapp",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
@@ -440,16 +455,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "NewDeviceSetupUIService",
-      "bundleIdentifier": "com.apple.NewDeviceSetupUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NewDeviceSetup.png"
-    },
-    {
-      "name": "AppleIDSetupUIService (Apple ID)",
-      "bundleIdentifier": "com.apple.AppleIDSetupUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
     }
   ]
 }
