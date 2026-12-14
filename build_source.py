@@ -35,8 +35,8 @@ SOURCE_DESCRIPTION = (
     "GitHub 仓库的最新 release 拉取，有多个商店分包时取 SideStore 版，"
     "不再依赖其他订阅源。每天自动检查更新。"
 )
-SOURCE_ICON = "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icon.jpg"
-SOURCE_WEBSITE = "https://github.com/uaococ/Sidestore-source"
+SOURCE_ICON = "https://raw.githubusercontent.com/uaococ/source/main/icon.jpg"
+SOURCE_WEBSITE = "https://github.com/uaococ/source"
 
 GH_PROXY_RE = re.compile(r"https://gh-proxy\.(?:com|org)/")
 
