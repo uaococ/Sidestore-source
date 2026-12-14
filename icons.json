@@ -52,11 +52,6 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp"
     },
     {
-      "name": "AirBeep",
-      "bundleIdentifier": "com.linkpass888.airbeep",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/AirBeep.png"
-    },
-    {
       "name": "AirCard-iOS",
       "bundleIdentifier": "com.mak5er.aircard",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp"
