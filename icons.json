@@ -2,6 +2,11 @@
   "name": "uaococ 图标",
   "apps": [
     {
+      "name": "ALink Apps+",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ALinkAppsPlus.png"
+    },
+    {
       "name": "AltStore Classic",
       "bundleIdentifier": "com.rileytestut.AltStore",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-Classic.png"
