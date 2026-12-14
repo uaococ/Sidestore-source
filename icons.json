@@ -717,6 +717,11 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp"
     },
     {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/LaunchShield.png"
+    },
+    {
       "name": "LCSign",
       "bundleIdentifier": "com.huami.LoadController",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/LCSign.png"
