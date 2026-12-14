@@ -630,6 +630,11 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
+      "name": "iMessageAppsViewService (Messages)",
+      "bundleIdentifier": "com.apple.iMessageAppsViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iMessageApps.png"
     }
   ]
 }
