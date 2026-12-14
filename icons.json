@@ -595,6 +595,11 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
+      "name": "AXRemoteViewService",
+      "bundleIdentifier": "com.apple.AXRemoteViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AXRemoteViewService.png"
     }
   ]
 }
