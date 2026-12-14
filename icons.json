@@ -217,6 +217,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
     },
     {
+      "name": "DiagnosticsService",
+      "bundleIdentifier": "com.apple.DiagnosticsService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DiagnosticsService.png"
+    },
+    {
       "name": "DictationExperience",
       "bundleIdentifier": "com.apple.DictationExperience",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DictationExperience.png"
@@ -260,6 +265,11 @@
       "name": "FontPickerUIService",
       "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
+    },
+    {
+      "name": "FullKeyboardAccess",
+      "bundleIdentifier": "com.apple.fullkeyboardaccess",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FullKeyboardAccess.png"
     },
     {
       "name": "GameCenterRemoteAlert",
