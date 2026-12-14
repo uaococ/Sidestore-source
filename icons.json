@@ -695,6 +695,16 @@
       "name": "CarPlaySetupApp",
       "bundleIdentifier": "com.apple.CarPlaySetupApp",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlaySetupApp.png"
+    },
+    {
+      "name": "TVAccessViewService",
+      "bundleIdentifier": "com.apple.TVAccessViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TVAccessViewService.png"
+    },
+    {
+      "name": "FCAuthenticationUI",
+      "bundleIdentifier": "com.apple.FCAuthenticationUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FCAuthenticationUI.png"
     }
   ]
 }
