@@ -67,6 +67,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
     },
     {
+      "name": "ColorPickerUIService",
+      "bundleIdentifier": "com.apple.UIKit.ColorPickerUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ColorPickerUIService.png"
+    },
+    {
       "name": "ContactsUI LimitedAccess",
       "bundleIdentifier": "com.apple.ContactsUI.LimitedAccessPromptView",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUILimitedAccess.png"
