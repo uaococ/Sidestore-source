@@ -17,6 +17,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-PAL.png"
     },
     {
+      "name": "AppDistributionLaunchAngel (App Store)",
+      "bundleIdentifier": "com.apple.AppDistributionLaunchAngel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppStore.png"
+    },
+    {
       "name": "Apple Pay",
       "bundleIdentifier": "com.apple.ServicesPaymentAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ApplePay.png"
