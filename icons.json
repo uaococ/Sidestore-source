@@ -127,6 +127,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
     },
     {
+      "name": "WidgetRenderer",
+      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-Default",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer.png"
+    },
+    {
       "name": "wloc",
       "bundleIdentifier": "com.yu9191.wloc",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
