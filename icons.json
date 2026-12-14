@@ -1242,6 +1242,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
     },
     {
+      "name": "StoreKitUIService (App Store)",
+      "bundleIdentifier": "com.apple.ios.StoreKitUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
+    },
+    {
       "name": "SubcredentialUIService",
       "bundleIdentifier": "com.apple.SubcredentialUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SubcredentialUIService.png"
