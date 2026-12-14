@@ -365,6 +365,11 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
+    },
+    {
+      "name": "WidgetRenderer-CarPlay",
+      "bundleIdentifier": "com.apple.chrono.WidgetRenderer-CarPlay",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WidgetRenderer-CarPlay.png"
     }
   ]
 }
