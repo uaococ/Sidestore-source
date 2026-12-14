@@ -1915,6 +1915,11 @@
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp"
+    },
+    {
+      "name": "WebKit PushBundle (Safari)",
+      "matchPrefix": "com.apple.WebKit.PushBundle.",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Safari.png"
     }
   ]
 }
