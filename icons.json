@@ -257,6 +257,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FamilyExtensionHost.png"
     },
     {
+      "name": "FinanceStub",
+      "bundleIdentifier": "com.apple.FinanceStub",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FinanceStub.png"
+    },
+    {
       "name": "FinanceUIService (Stocks)",
       "bundleIdentifier": "com.apple.FinanceUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FinanceUIService.png"
