@@ -112,6 +112,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ColorPickerUIService.png"
     },
     {
+      "name": "CompanionViewService",
+      "bundleIdentifier": "com.apple.CompanionViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompanionViewService.png"
+    },
+    {
       "name": "CompassCalibrationViewService (Compass)",
       "bundleIdentifier": "com.apple.CompassCalibrationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompassCalibration.png"
@@ -302,6 +307,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PDUIApp.png"
     },
     {
+      "name": "PeopleMessageService",
+      "bundleIdentifier": "com.apple.PeopleMessageService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PeopleMessageService.png"
+    },
+    {
       "name": "PhotosViewService (Photos)",
       "bundleIdentifier": "com.apple.PhotosViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
@@ -310,6 +320,11 @@
       "name": "ProximityReaderSceneUI",
       "bundleIdentifier": "com.apple.ProximityReaderSceneUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReaderSceneUI.png"
+    },
+    {
+      "name": "PublicHealthRemoteUI",
+      "bundleIdentifier": "com.apple.PublicHealthRemoteUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PublicHealthRemoteUI.png"
     },
     {
       "name": "RemoteAlerts",
