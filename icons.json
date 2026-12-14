@@ -192,6 +192,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CredentialSharingService.png"
     },
     {
+      "name": "CTCarrierSpaceAuth",
+      "bundleIdentifier": "com.apple.CTCarrierSpaceAuth",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CTCarrierSpaceAuth.png"
+    },
+    {
       "name": "CTNotifyUIService",
       "bundleIdentifier": "com.apple.CTNotifyUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CTNotifyUIService.png"
