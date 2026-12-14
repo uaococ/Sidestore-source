@@ -192,6 +192,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
     },
     {
+      "name": "PDUIApp (Privacy Disclosure)",
+      "bundleIdentifier": "com.apple.PDUIApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PDUIApp.png"
+    },
+    {
       "name": "PhotosViewService (Photos)",
       "bundleIdentifier": "com.apple.PhotosViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
