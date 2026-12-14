@@ -192,6 +192,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
     },
     {
+      "name": "RemoteAlerts",
+      "bundleIdentifier": "com.apple.messages.RemoteAlerts",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RemoteAlerts.png"
+    },
+    {
       "name": "replaykitangel (ReplayKit)",
       "bundleIdentifier": "com.apple.replaykitangel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
