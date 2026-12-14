@@ -202,6 +202,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Screenshots.png"
     },
     {
+      "name": "ScreenTimeSettingsShield",
+      "bundleIdentifier": "com.apple.internal.ScreenTimeSettingsShield",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenTimeSettingsShield.png"
+    },
+    {
       "name": "Seekly",
       "bundleIdentifier": "cc.forserein.needseek",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Seekly.png"
