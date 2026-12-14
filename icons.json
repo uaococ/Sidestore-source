@@ -1297,6 +1297,11 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp"
     },
     {
+      "name": "TrustInsightsUIService",
+      "bundleIdentifier": "com.apple.TrustInsightsUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/TrustInsightsUIService.png"
+    },
+    {
       "name": "Tsumiru",
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp"
