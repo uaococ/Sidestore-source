@@ -137,6 +137,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MediaRemoteUI.png"
     },
     {
+      "name": "MediaRemoteUIService",
+      "bundleIdentifier": "com.apple.MediaRemoteUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MediaRemoteUIService.png"
+    },
+    {
       "name": "Minis",
       "bundleIdentifier": "com.openminis.app",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
