@@ -2,6 +2,11 @@
   "name": "uaococ 图标",
   "apps": [
     {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirBeep.png"
+    },
+    {
       "name": "ALink Apps+",
       "bundleIdentifier": "com.pcgger.alink.apps.plus",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ALinkAppsPlus.png"
@@ -45,6 +50,11 @@
       "name": "HashtagImages",
       "bundleIdentifier": "com.apple.siri.parsec.HashtagImagesApp",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HashtagImages.png"
+    },
+    {
+      "name": "hotd0g",
+      "matchName": "hotd0g",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/hotd0g.png"
     },
     {
       "name": "InCallService (Phone)",
@@ -110,11 +120,6 @@
       "name": "Stickers",
       "bundleIdentifier": "com.apple.Stickers.UserGenerated",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
-    },
-    {
-      "name": "StoreKitUIService (App Store)",
-      "bundleIdentifier": "com.apple.ios.StoreKitUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
     },
     {
       "name": "Web (Safari)",
