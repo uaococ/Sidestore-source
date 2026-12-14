@@ -1269,53 +1269,6 @@
       "minOSVersion": "18.4"
     },
     {
-      "name": "红果独立版",
-      "bundleIdentifier": "com.ooiua.hongguo.ios",
-      "developerName": "OOIUa",
-      "subtitle": "在 iPhone 上发现好剧，随时接着看",
-      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
-      ],
-      "tintColor": "#E8463F",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-10T05:01:44Z",
-          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
-          "size": 3727769,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.37",
-          "date": "2026-12-03T11:37:47Z",
-          "localizedDescription": "### 新增\n- 横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n- 横屏播放时轻点画面，顶部可查看系统时间和电量。\n- 弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n\n### 优化\n- 统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n- 调整沉浸暗场首页布局、底栏名称和预览进度显示。\n- 减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n\n### 修复\n- 修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n- 修复搜索翻页失败时已获取的结果丢失的问题。",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
-          "size": 2704780,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.1.36",
-          "date": "2026-12-02T14:58:12Z",
-          "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
-          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
-          "size": 2604323,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-10T05:01:44Z",
-      "versionDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
-      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
-      "size": 3727769,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "hotd0g",
       "bundleIdentifier": "com.roooot.blobswap",
       "developerName": "uaococ",
@@ -2693,6 +2646,28 @@
       "minOSVersion": "17.0"
     },
     {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "iOS 端签名工具（Tina 精简版）",
+      "localizedDescription": "Tina 精简版：三栏、浅色设置、无内置源，更新走本订阅源。",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png",
+      "tintColor": "A405FA",
+      "versions": [
+        {
+          "version": "0.7.0-20261214.1+ef536e72",
+          "date": "2026-12-14T17:26:08Z",
+          "size": 18788028,
+          "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.7.0-20261214.1+ef536e72",
+      "versionDate": "2026-12-14T17:26:08Z",
+      "size": 18788028,
+      "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa"
+    },
+    {
       "name": "Silverphase",
       "bundleIdentifier": "com.silverphase.editor",
       "developerName": "akinal5765-byte",
@@ -3551,6 +3526,53 @@
       "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
       "size": 14916202,
       "minOSVersion": "15.1"
+    },
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "subtitle": "在 iPhone 上发现好剧，随时接着看",
+      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+      ],
+      "tintColor": "#E8463F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-10T05:01:44Z",
+          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+          "size": 3727769,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.37",
+          "date": "2026-12-03T11:37:47Z",
+          "localizedDescription": "### 新增\n- 横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n- 横屏播放时轻点画面，顶部可查看系统时间和电量。\n- 弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n\n### 优化\n- 统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n- 调整沉浸暗场首页布局、底栏名称和预览进度显示。\n- 减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n\n### 修复\n- 修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n- 修复搜索翻页失败时已获取的结果丢失的问题。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
+          "size": 2704780,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.36",
+          "date": "2026-12-02T14:58:12Z",
+          "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
+          "size": 2604323,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.2.1",
+      "versionDate": "2026-12-10T05:01:44Z",
+      "versionDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
+      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+      "size": 3727769,
+      "minOSVersion": "17.0"
     }
   ],
   "news": [

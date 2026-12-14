@@ -1768,7 +1768,7 @@
     },
     {
       "name": "SideStore",
-      "bundleIdentifier": "com.SideStore.SideStore",
+      "bundleIdentifier": "com.SideStore",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/SideStore.png"
     },
     {
