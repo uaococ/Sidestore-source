@@ -542,6 +542,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
     },
     {
+      "name": "Smart Card",
+      "bundleIdentifier": "com.apple.ctkui",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SmartCard.png"
+    },
+    {
       "name": "SpringBoardEducation",
       "bundleIdentifier": "com.apple.SpringBoardEducation",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SpringBoardEducation.png"
