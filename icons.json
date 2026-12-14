@@ -107,6 +107,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DictationExperience.png"
     },
     {
+      "name": "FindMyExtension (Find My)",
+      "bundleIdentifier": "com.apple.icloud.FindMyDevice.FindMyExtensionContainer",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
+    },
+    {
       "name": "GameOverlayUI",
       "bundleIdentifier": "com.apple.GameOverlayUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameOverlayUI.png"
