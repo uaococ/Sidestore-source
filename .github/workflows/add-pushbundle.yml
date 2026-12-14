@@ -1,0 +1,23 @@
+name: Add PushBundle icon
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add entry
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          d=json.load(open('icons.json'))
+          if not any(a.get('matchPrefix')=='com.apple.WebKit.PushBundle.' for a in d['apps']):
+              d['apps'].append({'name':'WebKit PushBundle (Safari)','matchPrefix':'com.apple.WebKit.PushBundle.','iconURL':'https://raw.githubusercontent.com/uaococ/source/main/icons/Safari.png'})
+              open('icons.json','w').write(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PYEOF
+          git config user.name uaococ
+          git config user.email uaococ@gmail.com
+          git add icons.json
+          git diff --cached --quiet || git commit -m "icons.json 加 PushBundle 前缀匹配共用 Safari 图标"
+          git push
