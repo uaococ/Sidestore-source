@@ -32,11 +32,6 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iPadn.png"
     },
     {
-      "name": "看剧AI",
-      "bundleIdentifier": "com.h5.shell.aimovie.kanju",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
       "name": "LCSign",
       "bundleIdentifier": "com.huami.LoadController",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LCSign.png"
@@ -72,6 +67,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
     },
     {
+      "name": "Web (Safari)",
+      "bundleIdentifier": "com.apple.webapp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
+    },
+    {
       "name": "wloc",
       "bundleIdentifier": "com.yu9191.wloc",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
@@ -80,6 +80,11 @@
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/X.png"
+    },
+    {
+      "name": "看剧AI",
+      "bundleIdentifier": "com.h5.shell.aimovie.kanju",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
     }
   ]
 }
