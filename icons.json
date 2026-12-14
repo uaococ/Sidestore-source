@@ -390,6 +390,11 @@
       "name": "FontPickerUIService",
       "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
+    },
+    {
+      "name": "MagnifierAngel (Magnifier)",
+      "bundleIdentifier": "com.apple.accessibility.MagnifierAngel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MagnifierAngel.png"
     }
   ]
 }
