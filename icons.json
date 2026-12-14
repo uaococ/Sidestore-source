@@ -147,6 +147,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
     },
     {
+      "name": "PhotosUIService (Photos)",
+      "bundleIdentifier": "com.apple.Photos.PhotosUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
+    },
+    {
       "name": "replaykitangel (ReplayKit)",
       "bundleIdentifier": "com.apple.replaykitangel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
