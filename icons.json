@@ -107,6 +107,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ColorPickerUIService.png"
     },
     {
+      "name": "CompassCalibrationViewService (Compass)",
+      "bundleIdentifier": "com.apple.CompassCalibrationViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompassCalibration.png"
+    },
+    {
       "name": "ContactsUI LimitedAccess",
       "bundleIdentifier": "com.apple.ContactsUI.LimitedAccessPromptView",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUILimitedAccess.png"
@@ -127,6 +132,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DictationExperience.png"
     },
     {
+      "name": "DockKitPairing",
+      "bundleIdentifier": "com.apple.dockkit.pairinguiservice",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DockKitPairing.png"
+    },
+    {
       "name": "DocumentManager DockFolderViewService (Files)",
       "bundleIdentifier": "com.apple.DocumentManager.DockFolderViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DocumentManagerDockFolder.png"
@@ -135,6 +145,11 @@
       "name": "FindMyExtension (Find My)",
       "bundleIdentifier": "com.apple.icloud.FindMyDevice.FindMyExtensionContainer",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
+    },
+    {
+      "name": "FontPickerUIService",
+      "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
     },
     {
       "name": "GameCenterUIService",
@@ -192,6 +207,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LocalDevVPN.png"
     },
     {
+      "name": "MagnifierAngel (Magnifier)",
+      "bundleIdentifier": "com.apple.accessibility.MagnifierAngel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MagnifierAngel.png"
+    },
+    {
       "name": "MailCompositionService (Mail)",
       "bundleIdentifier": "com.apple.MailCompositionService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Mail.png"
@@ -220,6 +240,11 @@
       "name": "Ouro白",
       "bundleIdentifier": "app.ouro.host",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
+    },
+    {
+      "name": "PassbookSecureUIService (Wallet)",
+      "bundleIdentifier": "com.apple.PassbookSecureUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
     },
     {
       "name": "PassbookUISceneService (Wallet)",
@@ -260,6 +285,11 @@
       "name": "ScreenSharing Terms",
       "bundleIdentifier": "com.apple.screensharing.TermsAndConditionsViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenSharingTerms.png"
+    },
+    {
+      "name": "ScreenSharingViewService",
+      "bundleIdentifier": "com.apple.ScreenSharingViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenSharingViewService.png"
     },
     {
       "name": "Screenshots",
@@ -385,31 +415,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "CompassCalibrationViewService (Compass)",
-      "bundleIdentifier": "com.apple.CompassCalibrationViewService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompassCalibration.png"
-    },
-    {
-      "name": "FontPickerUIService",
-      "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
-    },
-    {
-      "name": "MagnifierAngel (Magnifier)",
-      "bundleIdentifier": "com.apple.accessibility.MagnifierAngel",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MagnifierAngel.png"
-    },
-    {
-      "name": "DockKitPairing",
-      "bundleIdentifier": "com.apple.dockkit.pairinguiservice",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DockKitPairing.png"
-    },
-    {
-      "name": "ScreenSharingViewService",
-      "bundleIdentifier": "com.apple.ScreenSharingViewService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenSharingViewService.png"
     }
   ]
 }
