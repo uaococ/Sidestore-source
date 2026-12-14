@@ -1,0 +1,75 @@
+{
+  "name": "uaococ 图标",
+  "apps": [
+    {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-Classic.png"
+    },
+    {
+      "name": "AltStore PAL",
+      "bundleIdentifier": "io.altstore.AltStore",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-PAL.png"
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iPadn.png"
+    },
+    {
+      "name": "LCSign",
+      "bundleIdentifier": "com.huami.LoadController",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LCSign.png"
+    },
+    {
+      "name": "LocalDevVPN",
+      "bundleIdentifier": "com.jkcoxson.LocalDevVPN",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/LocalDevVPN.png"
+    },
+    {
+      "name": "Minis",
+      "bundleIdentifier": "com.openminis.app",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
+    },
+    {
+      "name": "Muse",
+      "bundleIdentifier": "com.facebook.hatch2",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Muse.png"
+    },
+    {
+      "name": "Ouro白",
+      "bundleIdentifier": "app.ouro.host",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
+    },
+    {
+      "name": "Seekly",
+      "bundleIdentifier": "cc.forserein.needseek",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Seekly.png"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
+    },
+    {
+      "name": "wloc",
+      "bundleIdentifier": "com.yu9191.wloc",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
+    },
+    {
+      "name": "X",
+      "bundleIdentifier": "com.atebits.Tweetie",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/X.png"
+    }
+  ]
+}
