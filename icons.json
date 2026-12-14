@@ -32,6 +32,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirBeep.png"
     },
     {
+      "name": "AirDropUI (AirDrop)",
+      "bundleIdentifier": "com.apple.Sharing.AirDropUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirDropUI.png"
+    },
+    {
       "name": "ALink Apps+",
       "bundleIdentifier": "com.pcgger.alink.apps.plus",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ALinkAppsPlus.png"
@@ -50,6 +55,11 @@
       "name": "AMSUIAuthenticationViewService",
       "bundleIdentifier": "com.apple.AMSUIAuthenticationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AMSUIAuthentication.png"
+    },
+    {
+      "name": "AppDeletionUIHost",
+      "bundleIdentifier": "com.apple.AppDeletionUIHost",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppDeletionUIHost.png"
     },
     {
       "name": "AppDistributionLaunchAngel (App Store)",
