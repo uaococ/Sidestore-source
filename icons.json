@@ -2,6 +2,11 @@
   "name": "uaococ 图标",
   "apps": [
     {
+      "name": "AccessoryNotifications",
+      "bundleIdentifier": "com.apple.AccessoryNotifications.SourceSelection",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccessoryNotifications.png"
+    },
+    {
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirBeep.png"
