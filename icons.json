@@ -232,6 +232,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
     },
     {
+      "name": "SIMSetupUIBannerService",
+      "bundleIdentifier": "com.apple.SIMSetupUIBannerService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
+    },
+    {
       "name": "SIMSetupUIService",
       "bundleIdentifier": "com.apple.SIMSetupUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
