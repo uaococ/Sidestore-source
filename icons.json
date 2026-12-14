@@ -57,6 +57,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
     },
     {
+      "name": "ClipViewService",
+      "bundleIdentifier": "com.apple.ClipViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ClipViewService.png"
+    },
+    {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Coda.png"
