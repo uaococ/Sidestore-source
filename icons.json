@@ -22,6 +22,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-PAL.png"
     },
     {
+      "name": "AMSUIAuthenticationViewService",
+      "bundleIdentifier": "com.apple.AMSUIAuthenticationViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AMSUIAuthentication.png"
+    },
+    {
       "name": "AppDistributionLaunchAngel (App Store)",
       "bundleIdentifier": "com.apple.AppDistributionLaunchAngel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppStore.png"
