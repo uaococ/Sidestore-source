@@ -232,6 +232,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MediaRemoteUIService.png"
     },
     {
+      "name": "Messages Business",
+      "bundleIdentifier": "com.apple.icloud.apps.messages.business",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MessagesBusiness.png"
+    },
+    {
       "name": "Minis",
       "bundleIdentifier": "com.openminis.app",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Minis.png"
