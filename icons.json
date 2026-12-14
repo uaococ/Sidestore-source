@@ -402,6 +402,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Mail.png"
     },
     {
+      "name": "MBHelperApp",
+      "bundleIdentifier": "com.apple.MBHelperApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MBHelperApp.png"
+    },
+    {
       "name": "MediaRemoteUI",
       "bundleIdentifier": "com.apple.MediaRemoteUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/MediaRemoteUI.png"
