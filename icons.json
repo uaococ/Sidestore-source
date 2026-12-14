@@ -112,6 +112,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/HealthPrivacyService.png"
     },
     {
+      "name": "Home ProximityDynamicIslandUIService (Home)",
+      "bundleIdentifier": "com.apple.Home.ProximityDynamicIslandUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Home.png"
+    },
+    {
       "name": "hotd0g",
       "matchName": "hotd0g",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/hotd0g.png"
