@@ -565,6 +565,11 @@
       "name": "CloudKit ShareBear",
       "bundleIdentifier": "com.apple.CloudKit.ShareBear",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CloudKitShareBear.png"
+    },
+    {
+      "name": "GuestUserHandoverSetup",
+      "bundleIdentifier": "com.apple.GuestUserHandoverSetup",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GuestUserHandover.png"
     }
   ]
 }
