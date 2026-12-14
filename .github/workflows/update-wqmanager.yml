@@ -1,0 +1,26 @@
+name: Update WQManager entry
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update entry
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          d=json.load(open('apps.json'))
+          url='https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261215.70-unsigned.ipa'
+          for a in d['apps']:
+              if a.get('bundleIdentifier')=='mumu.pduola.WQManager':
+                  a['version']='0.7.1-20261215.70'; a['versionDate']='2026-12-14T16:26:00Z'; a['downloadURL']=url; a['size']=1334443
+                  v=a['versions'][0]; v['version']='0.7.1-20261215.70'; v['date']='2026-12-14T16:26:00Z'; v['downloadURL']=url; v['size']=1334443
+          open('apps.json','w').write(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PYEOF
+          git config user.name uaococ
+          git config user.email uaococ@gmail.com
+          git add apps.json
+          git commit -m "WQManager 更新到 uaococ latest 0.7.1-20261215.70"
+          git push
