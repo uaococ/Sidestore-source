@@ -62,6 +62,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ouro.png"
     },
     {
+      "name": "Ruby",
+      "bundleIdentifier": "com.example.RubyReel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
+    },
+    {
       "name": "Screenshots",
       "bundleIdentifier": "com.apple.ScreenshotServicesService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Screenshots.png"
