@@ -655,6 +655,11 @@
       "name": "iMessageAppsViewService (Messages)",
       "bundleIdentifier": "com.apple.iMessageAppsViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/iMessageApps.png"
+    },
+    {
+      "name": "BacklinkIndicator",
+      "bundleIdentifier": "com.apple.BacklinkIndicator",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/BacklinkIndicator.png"
     }
   ]
 }
