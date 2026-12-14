@@ -172,6 +172,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FindMyExtension.png"
     },
     {
+      "name": "FMDMagSafeSetup",
+      "bundleIdentifier": "com.apple.FMDMagSafeSetupRemoteUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FMDMagSafeSetup.png"
+    },
+    {
       "name": "FontPickerUIService",
       "bundleIdentifier": "com.apple.UIKit.FontPickerUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FontPickerUIService.png"
@@ -422,6 +427,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
     },
     {
+      "name": "StoreDemoViewService",
+      "bundleIdentifier": "com.apple.StoreDemoViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreDemoViewService.png"
+    },
+    {
       "name": "StoreKitUISceneService (App Store)",
       "bundleIdentifier": "com.apple.StoreKitUISceneService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreKit.png"
@@ -435,6 +445,11 @@
       "name": "SystemPaperViewService",
       "bundleIdentifier": "com.apple.SystemPaperViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SystemPaperViewService.png"
+    },
+    {
+      "name": "SystemVoiceAssistant",
+      "bundleIdentifier": "com.apple.SystemVoiceAssistant",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SystemVoiceAssistant.png"
     },
     {
       "name": "TDGSharingViewService",
@@ -510,16 +525,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "StoreDemoViewService",
-      "bundleIdentifier": "com.apple.StoreDemoViewService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/StoreDemoViewService.png"
-    },
-    {
-      "name": "SystemVoiceAssistant",
-      "bundleIdentifier": "com.apple.SystemVoiceAssistant",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SystemVoiceAssistant.png"
     }
   ]
 }
