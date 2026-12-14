@@ -152,6 +152,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/wloc.png"
     },
     {
+      "name": "WritingToolsUIService",
+      "bundleIdentifier": "com.apple.WritingToolsUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WritingTools.png"
+    },
+    {
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/X.png"
