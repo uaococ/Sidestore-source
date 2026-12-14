@@ -17,6 +17,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccountAuthenticationDialog.png"
     },
     {
+      "name": "ActivityMessagesApp",
+      "bundleIdentifier": "com.apple.ActivityMessagesApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ActivityMessagesApp.png"
+    },
+    {
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AirBeep.png"
