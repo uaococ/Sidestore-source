@@ -77,6 +77,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DDActionsService.png"
     },
     {
+      "name": "DictationExperience",
+      "bundleIdentifier": "com.apple.DictationExperience",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DictationExperience.png"
+    },
+    {
       "name": "GameOverlayUI",
       "bundleIdentifier": "com.apple.GameOverlayUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameOverlayUI.png"
@@ -145,11 +150,6 @@
       "name": "PassbookUISceneService (Wallet)",
       "bundleIdentifier": "com.apple.PassbookUISceneService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
-    },
-    {
-      "name": "PhotosUIService (Photos)",
-      "bundleIdentifier": "com.apple.Photos.PhotosUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
     },
     {
       "name": "replaykitangel (ReplayKit)",
