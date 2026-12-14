@@ -400,6 +400,11 @@
       "name": "DockKitPairing",
       "bundleIdentifier": "com.apple.dockkit.pairinguiservice",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/DockKitPairing.png"
+    },
+    {
+      "name": "ScreenSharingViewService",
+      "bundleIdentifier": "com.apple.ScreenSharingViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenSharingViewService.png"
     }
   ]
 }
