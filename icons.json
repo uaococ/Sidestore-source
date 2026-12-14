@@ -282,6 +282,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FCAuthenticationUI.png"
     },
     {
+      "name": "FeedbackRemote",
+      "bundleIdentifier": "com.apple.feedback.remote",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FeedbackRemote.png"
+    },
+    {
       "name": "FinanceStub",
       "bundleIdentifier": "com.apple.FinanceStub",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/FinanceStub.png"
@@ -522,6 +527,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/PublicHealthRemoteUI.png"
     },
     {
+      "name": "RecoverDeviceUI",
+      "bundleIdentifier": "com.apple.RecoverDeviceUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RecoverDeviceUI.png"
+    },
+    {
       "name": "RemoteAlerts",
       "bundleIdentifier": "com.apple.messages.RemoteAlerts",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RemoteAlerts.png"
@@ -585,6 +595,11 @@
       "name": "Seekly",
       "bundleIdentifier": "cc.forserein.needseek",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Seekly.png"
+    },
+    {
+      "name": "SESUIServiceApp",
+      "bundleIdentifier": "com.apple.SESUIServiceApp",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SESUIServiceApp.png"
     },
     {
       "name": "SharingUIService",
