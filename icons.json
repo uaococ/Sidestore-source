@@ -342,6 +342,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/RemoteAlerts.png"
     },
     {
+      "name": "RemotePassUIService (Wallet)",
+      "bundleIdentifier": "com.apple.RemotePassUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Wallet.png"
+    },
+    {
       "name": "replaykitangel (ReplayKit)",
       "bundleIdentifier": "com.apple.replaykitangel",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ReplayKit.png"
