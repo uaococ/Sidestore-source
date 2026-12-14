@@ -12,6 +12,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AltStore-PAL.png"
     },
     {
+      "name": "Apple Pay",
+      "bundleIdentifier": "com.apple.ServicesPaymentAngel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ApplePay.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
