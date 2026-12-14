@@ -162,6 +162,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SideStore.png"
     },
     {
+      "name": "SIMSetupUIService",
+      "bundleIdentifier": "com.apple.SIMSetupUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/SIMSetup.png"
+    },
+    {
       "name": "Stickers",
       "bundleIdentifier": "com.apple.Stickers.UserGenerated",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Stickers.png"
