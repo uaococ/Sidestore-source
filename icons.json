@@ -187,6 +187,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Ruby.png"
     },
     {
+      "name": "ScreenSharing Terms",
+      "bundleIdentifier": "com.apple.screensharing.TermsAndConditionsViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenSharingTerms.png"
+    },
+    {
       "name": "Screenshots",
       "bundleIdentifier": "com.apple.ScreenshotServicesService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Screenshots.png"
