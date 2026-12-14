@@ -83,32 +83,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "AirBeep",
-      "bundleIdentifier": "com.linkpass888.airbeep",
-      "developerName": "uaococ",
-      "subtitle": "静默通话录音提示音（修改版）",
-      "localizedDescription": "AirBeep 修改版：通话录音静音、自定义钱包卡面、自定义状态栏、自定义应用图标、自定义相机、注销设备、清除全部红点角标、沙盒 Token；只用 Token，备份存系统目录 airbeep-backups。未签名 IPA，需自行签名后安装。",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/AirBeep.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.0.5-20261214.25",
-          "date": "2026-12-12T11:40:24Z",
-          "localizedDescription": "AirBeep 修改版：通话录音静音、自定义钱包卡面、自定义状态栏、自定义应用图标、自定义相机、注销设备、清除全部红点角标、沙盒 Token；只用 Token，备份存系统目录 airbeep-backups。未签名 IPA，需自行签名后安装。",
-          "downloadURL": "https://github.com/uaococ/AirBeep/releases/download/latest/airbeep-v3.0.5-20261214.25-unsigned.ipa",
-          "size": 603000,
-          "buildVersion": "19",
-          "minOSVersion": "18.1"
-        }
-      ],
-      "version": "3.0.5-20261214.25",
-      "versionDate": "2026-12-12T11:40:24Z",
-      "versionDescription": "AirBeep 修改版：通话录音静音、自定义钱包卡面、自定义状态栏、自定义应用图标、自定义相机、注销设备、清除全部红点角标、沙盒 Token；只用 Token，备份存系统目录 airbeep-backups。未签名 IPA，需自行签名后安装。",
-      "downloadURL": "https://github.com/uaococ/AirBeep/releases/download/latest/airbeep-v3.0.5-20261214.25-unsigned.ipa",
-      "size": 603000,
-      "minOSVersion": "18.1"
-    },
-    {
       "name": "AirCard-iOS",
       "bundleIdentifier": "com.mak5er.aircard",
       "developerName": "Mak5er",
