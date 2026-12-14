@@ -977,6 +977,11 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp"
     },
     {
+      "name": "PhotosUIService (Photos)",
+      "bundleIdentifier": "com.apple.Photos.PhotosUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
+    },
+    {
       "name": "PhotosViewService (Photos)",
       "bundleIdentifier": "com.apple.PhotosViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
