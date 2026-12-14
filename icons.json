@@ -2,6 +2,11 @@
   "name": "uaococ 图标",
   "apps": [
     {
+      "name": "AAUIViewService",
+      "bundleIdentifier": "com.apple.AAUIViewService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AAUIViewService.png"
+    },
+    {
       "name": "AccessoryNotifications",
       "bundleIdentifier": "com.apple.AccessoryNotifications.SourceSelection",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AccessoryNotifications.png"
@@ -62,6 +67,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppProtectionUIHost.png"
     },
     {
+      "name": "AppSSOUIService",
+      "bundleIdentifier": "com.apple.AppSSOUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AppSSOUIService.png"
+    },
+    {
       "name": "AuthKitUIService (Apple ID)",
       "bundleIdentifier": "com.apple.AuthKitUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
@@ -110,6 +120,11 @@
       "name": "ClipViewService",
       "bundleIdentifier": "com.apple.ClipViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ClipViewService.png"
+    },
+    {
+      "name": "CloudKit ShareBear",
+      "bundleIdentifier": "com.apple.CloudKit.ShareBear",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CloudKitShareBear.png"
     },
     {
       "name": "CMViewSrvc",
@@ -215,6 +230,11 @@
       "name": "GameOverlayUI",
       "bundleIdentifier": "com.apple.GameOverlayUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GameOverlayUI.png"
+    },
+    {
+      "name": "GuestUserHandoverSetup",
+      "bundleIdentifier": "com.apple.GuestUserHandoverSetup",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GuestUserHandover.png"
     },
     {
       "name": "HashtagImages",
@@ -412,6 +432,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenTimeSettingsShield.png"
     },
     {
+      "name": "ScreenTimeUnlock",
+      "bundleIdentifier": "com.apple.ScreenTimeUnlock",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ScreenTimeUnlock.png"
+    },
+    {
       "name": "Seekly",
       "bundleIdentifier": "cc.forserein.needseek",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Seekly.png"
@@ -560,16 +585,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "CloudKit ShareBear",
-      "bundleIdentifier": "com.apple.CloudKit.ShareBear",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CloudKitShareBear.png"
-    },
-    {
-      "name": "GuestUserHandoverSetup",
-      "bundleIdentifier": "com.apple.GuestUserHandoverSetup",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/GuestUserHandover.png"
     }
   ]
 }
