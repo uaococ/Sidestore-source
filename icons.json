@@ -97,6 +97,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Camera.png"
     },
     {
+      "name": "CarPlaySplashScreen",
+      "bundleIdentifier": "com.apple.CarPlaySplashScreen",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CarPlaySplashScreen.png"
+    },
+    {
       "name": "cilicili",
       "bundleIdentifier": "com.rayc.cilicili",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/cilicili.png"
@@ -130,6 +135,11 @@
       "name": "CompassCalibrationViewService (Compass)",
       "bundleIdentifier": "com.apple.CompassCalibrationViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/CompassCalibration.png"
+    },
+    {
+      "name": "ContactsUI Carousel (Contacts)",
+      "bundleIdentifier": "com.apple.ContactsUI.Carousel",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUICarousel.png"
     },
     {
       "name": "ContactsUI LimitedAccess",
@@ -332,14 +342,14 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Photos.png"
     },
     {
-      "name": "ProximityReaderUIService",
-      "bundleIdentifier": "com.apple.ProximityReaderUIService",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReader.png"
-    },
-    {
       "name": "ProximityReaderSceneUI",
       "bundleIdentifier": "com.apple.ProximityReaderSceneUI",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReaderSceneUI.png"
+    },
+    {
+      "name": "ProximityReaderUIService",
+      "bundleIdentifier": "com.apple.ProximityReaderUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ProximityReader.png"
     },
     {
       "name": "PublicHealthRemoteUI",
@@ -540,11 +550,6 @@
       "name": "看剧AI",
       "bundleIdentifier": "com.h5.shell.aimovie.kanju",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Kanju.png"
-    },
-    {
-      "name": "ContactsUI Carousel (Contacts)",
-      "bundleIdentifier": "com.apple.ContactsUI.Carousel",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/ContactsUICarousel.png"
     }
   ]
 }
