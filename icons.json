@@ -440,6 +440,11 @@
       "name": "NewDeviceSetupUIService",
       "bundleIdentifier": "com.apple.NewDeviceSetupUIService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/NewDeviceSetup.png"
+    },
+    {
+      "name": "AppleIDSetupUIService (Apple ID)",
+      "bundleIdentifier": "com.apple.AppleIDSetupUIService",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/AuthKitUIService.png"
     }
   ]
 }
