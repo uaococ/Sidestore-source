@@ -227,6 +227,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/Safari.png"
     },
     {
+      "name": "WebContentAnalysisUI",
+      "bundleIdentifier": "com.apple.WebContentFilter.remoteUI.WebContentAnalysisUI",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WebContentAnalysisUI.png"
+    },
+    {
       "name": "WebSheet (Safari)",
       "bundleIdentifier": "com.apple.WebSheet",
       "iconURL": "https://raw.githubusercontent.com/uaococ/Sidestore-source/main/icons/WebSheet.png"
