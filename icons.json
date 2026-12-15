@@ -883,8 +883,8 @@
     },
     {
       "name": "Gestalt",
-      "bundleIdentifier": "com.uaococ.Gestalt",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Gestalt/main/PreviewIcon.png"
+      "bundleIdentifier": "com.gestalt.Gestalt",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Gestalt.png"
     },
     {
       "name": "GestaltX",
