@@ -354,11 +354,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.1.1012",
-          "date": "2026-12-14T12:09:20Z",
+          "version": "0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
           "localizedDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- **Native Metal Post-FX + `.cube` 3D LUT (opt-in, zero GPU cost when Off).**\n  - Single-pass Metal shader (**Settings › Graphics › Visual effects (Post-FX)**, game page **Display**, and live **in-game menu › Display**): **FXAA**, **CAS sharpening** (5-tap), soft **Bloom**, **Brightness / Contrast / Gamma**, **Vibrance**, hardware trilinear Adobe **`.cube` 3D LUT** (`2³`–`65³`), **CRT** scanlines/curvature, and **Vignette**, with built-in **Off / Crisp / Vivid / Cinema / CRT Retro / Noir / Custom** presets.\n  - Works across **Direct3D 9/10/11/12** (DXMT), **OpenGL (Zink / GLES)**, and all **Vulkan** backends (**MoltenVK**, **MoltenVK-patched**, and **KosmicKrisp** on Metal 4). Runs *after* upscalers (**MetalFX Spatial**, **Lossless Scaling**) and frame generators (**MetalFX FrameGen**, **VideoToolbox Frame Interpolation**, **Lossless Scaling FrameGen**) and stays completely off with zero extra Metal passes whenever presets/effects are disabled.\n- **Steam achievement icons.** Achievement lists now load each achievement's actual Steam icon (upgraded to HTTPS with CDN fallback and bounded disk thumbnail caching) instead of falling back to the generic medal placeholder.\n- **Streaming local mod imports (up to 1 GiB/file & 4 GiB/mod).** Removed the 32 MiB in-memory cap on local mod imports via streaming disk staging and ZIP64 support (`1 GiB` per file, `4 GiB` per mod / ZIP, `16,384` entries) so large texture and asset mods import cleanly without spiking memory.\n- **Performance HUD battery percentage (`Batt XX%`).** Layout **4 (Report)** and **Custom HUD › Heat and battery › Battery (%)** now label remaining device battery as `Batt XX%` (amber under 20%, red at or below 10%) and guard `UIDevice` battery monitoring so the reading stays visible alongside other telemetry.\n\n## New features & interface fixes\n\n- **Fast permanent folder deletion inside `drive_c`.** Games copied directly into `wine/drive_c` from a computer can now be permanently deleted from the game's page or **Settings › Storage**, without going through the iOS Files app. System folders, saves, external drives and store roots remain protected.\n- **Windows Desktop customization.** Rename the Windows Desktop entry, pick a custom cover image, and add `.exe` or `.bat` shortcuts from Desktop options (**Add to Windows Desktop**).\n- **Arcade theme sync.** On first launch, Arcade automatically follows iOS Dark/Light appearance until you pick a different theme.\n- **External display / TV mode on iOS 27.** Registers `UISceneAccessory.externalNonInteractive` so external displays work properly on iOS 27.\n- **Touch controls.** Fixed an issue where \"tap to hold\" could cancel early, and synced touch preset changes cleanly with Settings.\n- **External storage.** Fixed relative path traversal in `GameMover` when moving games across symlinked storage roots.\n- **Smoother Steam downloads.** Moved `DepotDownloader`'s chunk loop off the main actor, switched progress ticks to incremental updates, and cached Auto-Tune and compatibility lookups so the interface stays responsive while downloading large games.\n- **Live logs & privacy scrubbing.** Strict `/api/log` path matching with optional Keychain key persistence and reset in Settings, plus expanded log scrubbing for GitHub tokens, `Bearer` headers and credential key-value pairs.\n- **Library scan & Dock crash reporting.** Add-a-game and library folder scans now ",
-          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
-          "size": 240217760,
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
           "minOSVersion": "18.0"
         },
         {
@@ -378,11 +378,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.1012",
-      "versionDate": "2026-12-14T12:09:20Z",
+      "version": "0.1.1014",
+      "versionDate": "2026-12-16T07:59:10Z",
       "versionDescription": "# BCD 0.1.1005 (Beta)\n\nBCD 0.1.1005 brings opt-in single-pass **Native Metal Post-FX + `.cube` 3D LUT** color grading across Direct3D, OpenGL/Zink and Vulkan, real **Steam achievement icons**, **1 GiB / 4 GiB streaming local mod imports** for texture mods, a clearer **Performance HUD battery percentage (`Batt XX%`)**, fast permanent folder deletion inside `drive_c`, customizable Windows Desktop entries, smoother Steam downloads, iOS 27 external display support, and engine, Auto-Tune and recommended-settings fixes based on 0.1.1000 beta reports.\n\n## Visual effects, Achievements, Mods & HUD\n\n- **Native Metal Post-FX + `.cube` 3D LUT (opt-in, zero GPU cost when Off).**\n  - Single-pass Metal shader (**Settings › Graphics › Visual effects (Post-FX)**, game page **Display**, and live **in-game menu › Display**): **FXAA**, **CAS sharpening** (5-tap), soft **Bloom**, **Brightness / Contrast / Gamma**, **Vibrance**, hardware trilinear Adobe **`.cube` 3D LUT** (`2³`–`65³`), **CRT** scanlines/curvature, and **Vignette**, with built-in **Off / Crisp / Vivid / Cinema / CRT Retro / Noir / Custom** presets.\n  - Works across **Direct3D 9/10/11/12** (DXMT), **OpenGL (Zink / GLES)**, and all **Vulkan** backends (**MoltenVK**, **MoltenVK-patched**, and **KosmicKrisp** on Metal 4). Runs *after* upscalers (**MetalFX Spatial**, **Lossless Scaling**) and frame generators (**MetalFX FrameGen**, **VideoToolbox Frame Interpolation**, **Lossless Scaling FrameGen**) and stays completely off with zero extra Metal passes whenever presets/effects are disabled.\n- **Steam achievement icons.** Achievement lists now load each achievement's actual Steam icon (upgraded to HTTPS with CDN fallback and bounded disk thumbnail caching) instead of falling back to the generic medal placeholder.\n- **Streaming local mod imports (up to 1 GiB/file & 4 GiB/mod).** Removed the 32 MiB in-memory cap on local mod imports via streaming disk staging and ZIP64 support (`1 GiB` per file, `4 GiB` per mod / ZIP, `16,384` entries) so large texture and asset mods import cleanly without spiking memory.\n- **Performance HUD battery percentage (`Batt XX%`).** Layout **4 (Report)** and **Custom HUD › Heat and battery › Battery (%)** now label remaining device battery as `Batt XX%` (amber under 20%, red at or below 10%) and guard `UIDevice` battery monitoring so the reading stays visible alongside other telemetry.\n\n## New features & interface fixes\n\n- **Fast permanent folder deletion inside `drive_c`.** Games copied directly into `wine/drive_c` from a computer can now be permanently deleted from the game's page or **Settings › Storage**, without going through the iOS Files app. System folders, saves, external drives and store roots remain protected.\n- **Windows Desktop customization.** Rename the Windows Desktop entry, pick a custom cover image, and add `.exe` or `.bat` shortcuts from Desktop options (**Add to Windows Desktop**).\n- **Arcade theme sync.** On first launch, Arcade automatically follows iOS Dark/Light appearance until you pick a different theme.\n- **External display / TV mode on iOS 27.** Registers `UISceneAccessory.externalNonInteractive` so external displays work properly on iOS 27.\n- **Touch controls.** Fixed an issue where \"tap to hold\" could cancel early, and synced touch preset changes cleanly with Settings.\n- **External storage.** Fixed relative path traversal in `GameMover` when moving games across symlinked storage roots.\n- **Smoother Steam downloads.** Moved `DepotDownloader`'s chunk loop off the main actor, switched progress ticks to incremental updates, and cached Auto-Tune and compatibility lookups so the interface stays responsive while downloading large games.\n- **Live logs & privacy scrubbing.** Strict `/api/log` path matching with optional Keychain key persistence and reset in Settings, plus expanded log scrubbing for GitHub tokens, `Bearer` headers and credential key-value pairs.\n- **Library scan & Dock crash reporting.** Add-a-game and library folder scans now ",
-      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
-      "size": 240217760,
+      "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+      "size": 240701010,
       "minOSVersion": "18.0"
     },
     {
@@ -829,11 +829,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "3.0.3",
-          "date": "2026-12-15T07:51:54Z",
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
           "localizedDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n## 手势\n- **双指滑动**：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n## 播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n## 互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n- 直播间进房后，顶部按钮避开灵动岛。\n- 离线推荐页的「重试」不再没反应。\n\n## 关于\n- 新增「关注我们」：点「去关注」在抖多里打开無為的抖音主页。\n- 新增「我们的其他 App」：音多、果多、果多 TV。\n- 关于页图标换成抖多自己的图标。\n\n## 感谢贡献者\n- 直播横屏、纯文字弹幕、自动续火花、视频预加载与弱网优化、续火花「对方可见才算成功」和私信卡顿优化，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#102](https://github.com/81199000/DouDuo/pull/102)、[#103](https://github.com/81199000/DouDuo/pull/103)），谢谢！\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-          "size": 22953725,
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+          "size": 22993980,
           "minOSVersion": "26.0"
         },
         {
@@ -869,11 +869,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.0.3",
-      "versionDate": "2026-12-15T07:51:54Z",
+      "version": "3.0.4",
+      "versionDate": "2026-12-16T05:03:28Z",
       "versionDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n## 手势\n- **双指滑动**：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n## 播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n## 互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n- 直播间进房后，顶部按钮避开灵动岛。\n- 离线推荐页的「重试」不再没反应。\n\n## 关于\n- 新增「关注我们」：点「去关注」在抖多里打开無為的抖音主页。\n- 新增「我们的其他 App」：音多、果多、果多 TV。\n- 关于页图标换成抖多自己的图标。\n\n## 感谢贡献者\n- 直播横屏、纯文字弹幕、自动续火花、视频预加载与弱网优化、续火花「对方可见才算成功」和私信卡顿优化，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#102](https://github.com/81199000/DouDuo/pull/102)、[#103](https://github.com/81199000/DouDuo/pull/103)），谢谢！\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
-      "size": 22953725,
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+      "size": 22993980,
       "minOSVersion": "26.0"
     },
     {
@@ -957,19 +957,19 @@
         ],
         "privacy": {}
       },
-      "version": "1.0.10",
+      "version": "1.0.11",
       "buildVersion": "33",
-      "versionDate": "2026-12-15T08:44:23Z",
+      "versionDate": "2026-12-16T03:08:01Z",
       "versionDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-      "size": 7106333,
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+      "size": 7104594,
       "versions": [
         {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
           "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333,
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
           "minOSVersion": "26.0"
         },
         {
@@ -1055,17 +1055,17 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.3",
-          "date": "2026-12-14T12:46:40Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "size": 1597951,
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.2.3",
-      "versionDate": "2026-12-14T12:46:40Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-      "size": 1597951,
+      "version": "0.2.4",
+      "versionDate": "2026-12-16T08:26:25Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+      "size": 1620319,
       "minOSVersion": "16.0"
     },
     {
@@ -1170,20 +1170,20 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.7.0-462",
+          "version": "1.7.2-463",
           "buildVersion": "456",
-          "date": "2026-12-11T09:06:08Z",
+          "date": "2026-12-16T01:55:18Z",
           "localizedDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n- On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n- Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n- An iPhone with a Home button, the iPad, the sidebar layout, the accessory bar and the software keyboard are unchanged.\n- Releases now carry their build: this one is tagged `v1.6.43-456`, its files are named `…-1.6.43-456…`, and the package's version is 1.6.43-456. Check for Updates on 1.6.43 offers it. 1.6.42 and earlier do not see it, and update through the APT repository, AltStore, or by hand.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.43-456-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.43-456.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
-          "size": 7341183,
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.2-463/GhostRemote-1.7.2-463.ipa",
+          "size": 7453930,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.7.0-462",
-      "versionDate": "2026-12-11T09:06:08Z",
+      "version": "1.7.2-463",
+      "versionDate": "2026-12-16T01:55:18Z",
       "versionDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n- On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n- Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n- An iPhone with a Home button, the iPad, the sidebar layout, the accessory bar and the software keyboard are unchanged.\n- Releases now carry their build: this one is tagged `v1.6.43-456`, its files are named `…-1.6.43-456…`, and the package's version is 1.6.43-456. Check for Updates on 1.6.43 offers it. 1.6.42 and earlier do not see it, and update through the APT repository, AltStore, or by hand.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.43-456-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.43-456.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
-      "size": 7341183,
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.2-463/GhostRemote-1.7.2-463.ipa",
+      "size": 7453930,
       "minOSVersion": "15.0"
     },
     {
@@ -1307,11 +1307,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.2.2",
-          "date": "2026-12-12T01:52:41Z",
+          "version": "0.2.3",
+          "date": "2026-12-16T01:49:16Z",
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at NX2Apple v1.5.4.\n- **Shaders precompiled to AIR (`.metallib`) at build time**, including tessellation and mesh/task shaders, so less compiling while playing.\n- **Multi-title collections** and **per-game settings**, including the game's language.\n- **The app in four languages** (English, French, Spanish, Chinese), chosen in the settings.\n- **Game exported as its own app (IPA)**: can leave `RomFS.img` and the shader pack out of the IPA to stay under 4 GB; they are written to `Exports/<game>/`, and the exported app asks only for those files (no game container, no `prod.keys`, DLC included whole). A « Before you play » card explains what to import. Deleting an exported IPA also deletes the `RomFS.img` and shader pack its export wrote (a pack shared on its own is kept).\n\n**Known limits**\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-          "size": 82491718,
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
+          "size": 112720085,
           "minOSVersion": "26.0"
         },
         {
@@ -1323,11 +1323,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.2.2",
-      "versionDate": "2026-12-12T01:52:41Z",
+      "version": "0.2.3",
+      "versionDate": "2026-12-16T01:49:16Z",
       "versionDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at NX2Apple v1.5.4.\n- **Shaders precompiled to AIR (`.metallib`) at build time**, including tessellation and mesh/task shaders, so less compiling while playing.\n- **Multi-title collections** and **per-game settings**, including the game's language.\n- **The app in four languages** (English, French, Spanish, Chinese), chosen in the settings.\n- **Game exported as its own app (IPA)**: can leave `RomFS.img` and the shader pack out of the IPA to stay under 4 GB; they are written to `Exports/<game>/`, and the exported app asks only for those files (no game container, no `prod.keys`, DLC included whole). A « Before you play » card explains what to import. Deleting an exported IPA also deletes the `RomFS.img` and shader pack its export wrote (a pack shared on its own is kept).\n\n**Known limits**\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
-      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-      "size": 82491718,
+      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
+      "size": 112720085,
       "minOSVersion": "26.0"
     },
     {
@@ -1387,19 +1387,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.1",
-          "date": "2026-09-18T23:43:28Z",
+          "version": "1.3.2",
+          "date": "2026-12-16T03:06:50Z",
           "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
-          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
-          "size": 4562979,
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.3.1",
-      "versionDate": "2026-09-18T23:43:28Z",
+      "version": "1.3.2",
+      "versionDate": "2026-12-16T03:06:50Z",
       "versionDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
-      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
-      "size": 4562979,
+      "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+      "size": 4678509,
       "minOSVersion": "16.0"
     },
     {
@@ -1853,19 +1853,19 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.0.2",
-          "date": "2026-11-02T08:03:58Z",
+          "version": "2.1.0",
+          "date": "2026-12-16T01:25:41Z",
           "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-          "size": 293317769,
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.0.2",
-      "versionDate": "2026-11-02T08:03:58Z",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T01:25:41Z",
       "versionDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-      "size": 293317769,
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+      "size": 326348407,
       "minOSVersion": "15.0"
     },
     {
@@ -2758,19 +2758,19 @@
       "category": "developer",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-10T01:26:49Z",
+          "version": "3.4.0",
+          "date": "2026-12-16T06:07:23Z",
           "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-          "size": 17353262,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-10T01:26:49Z",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
       "versionDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-      "size": 17353262,
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661,
       "minOSVersion": "17.4"
     },
     {
