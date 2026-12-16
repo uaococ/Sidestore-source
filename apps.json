@@ -1285,7 +1285,7 @@
           "date": "2026-12-16T01:49:16Z",
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at NX2Apple v1.5.4.\n- **Shaders precompiled to AIR (`.metallib`) at build time**, including tessellation and mesh/task shaders, so less compiling while playing.\n- **Multi-title collections** and **per-game settings**, including the game's language.\n- **The app in four languages** (English, French, Spanish, Chinese), chosen in the settings.\n- **Game exported as its own app (IPA)**: can leave `RomFS.img` and the shader pack out of the IPA to stay under 4 GB; they are written to `Exports/<game>/`, and the exported app asks only for those files (no game container, no `prod.keys`, DLC included whole). A « Before you play » card explains what to import. Deleting an exported IPA also deletes the `RomFS.img` and shader pack its export wrote (a pack shared on its own is kept).\n\n**Known limits**\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
-          "size": 112720085,
+          "size": 112721224,
           "minOSVersion": "26.0"
         },
         {
@@ -1301,7 +1301,7 @@
       "versionDate": "2026-12-16T01:49:16Z",
       "versionDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **iBuilderNX 0.2.0 replaces iBuilder 0.1.x.** Same bundle id `dev.ibuilder.app`, so SideStore offers it as an update and Documents (saves, `prod.keys`) is kept. **Games built by 0.1.x come from another engine and must be rebuilt once**: the app shows a banner on each of them.\n\n**New**\n- **New app and compiler architecture**: a native SwiftUI app driving the Rust core, the engine host at NX2Apple v1.5.4.\n- **Shaders precompiled to AIR (`.metallib`) at build time**, including tessellation and mesh/task shaders, so less compiling while playing.\n- **Multi-title collections** and **per-game settings**, including the game's language.\n- **The app in four languages** (English, French, Spanish, Chinese), chosen in the settings.\n- **Game exported as its own app (IPA)**: can leave `RomFS.img` and the shader pack out of the IPA to stay under 4 GB; they are written to `Exports/<game>/`, and the exported app asks only for those files (no game container, no `prod.keys`, DLC included whole). A « Before you play » card explains what to import. Deleting an exported IPA also deletes the `RomFS.img` and shader pack its export wrote (a pack shared on its own is kept).\n\n**Known limits**\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
       "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
-      "size": 112720085,
+      "size": 112721224,
       "minOSVersion": "26.0"
     },
     {
@@ -1452,11 +1452,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.34",
-          "date": "2026-12-15T12:42:01Z",
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:10Z",
           "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "size": 55438470,
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "size": 55789135,
           "minOSVersion": "16.0",
           "buildVersion": "12"
         },
@@ -1497,11 +1497,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.34",
-      "versionDate": "2026-12-15T12:42:01Z",
+      "version": "1.0.36",
+      "versionDate": "2026-12-16T11:47:10Z",
       "versionDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-      "size": 55438470,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+      "size": 55789135,
       "minOSVersion": "16.0"
     },
     {
@@ -1520,11 +1520,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.1.10",
-          "date": "2026-12-12T07:24:26Z",
+          "version": "3.2.0",
+          "date": "2026-12-16T09:38:22Z",
           "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-          "size": 21486513,
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "size": 20629713,
           "minOSVersion": "26.0"
         },
         {
@@ -1568,11 +1568,11 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.10",
-      "versionDate": "2026-12-12T07:24:26Z",
+      "version": "3.2.0",
+      "versionDate": "2026-12-16T09:38:22Z",
       "versionDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-      "size": 21486513,
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+      "size": 20629713,
       "minOSVersion": "26.0"
     },
     {
@@ -1645,11 +1645,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.79",
-          "date": "2026-12-15T19:03:14Z",
+          "version": "1.0.80",
+          "date": "2026-12-16T09:35:29Z",
           "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
-          "size": 40071096,
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+          "size": 40195621,
           "minOSVersion": "17.0"
         },
         {
@@ -1693,11 +1693,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.79",
-      "versionDate": "2026-12-15T19:03:14Z",
+      "version": "1.0.80",
+      "versionDate": "2026-12-16T09:35:29Z",
       "versionDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
-      "size": 40071096,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa",
+      "size": 40195621,
       "minOSVersion": "17.0"
     },
     {
@@ -3013,11 +3013,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.72",
-          "date": "2026-12-14T12:59:46Z",
+          "version": "0.9.73",
+          "date": "2026-12-16T11:50:24Z",
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-          "size": 3983302,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "size": 4009125,
           "minOSVersion": "26.0"
         },
         {
@@ -3331,11 +3331,11 @@
         ],
         "privacy": {}
       },
-      "version": "0.9.72",
-      "versionDate": "2026-12-14T12:59:46Z",
+      "version": "0.9.73",
+      "versionDate": "2026-12-16T11:50:24Z",
       "versionDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by ",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
-      "size": 3983302,
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+      "size": 4009125,
       "minOSVersion": "26.0"
     },
     {
