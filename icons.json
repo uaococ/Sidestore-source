@@ -539,7 +539,7 @@
     {
       "name": "Crack",
       "bundleIdentifier": "com.wq.hotd0g",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
       "name": "CredentialSharingService",
@@ -714,7 +714,7 @@
     {
       "name": "Facet",
       "matchName": "Facet",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
     },
     {
       "name": "FaceTime",
