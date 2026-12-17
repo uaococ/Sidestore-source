@@ -537,6 +537,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Support.png"
     },
     {
+      "name": "Crack",
+      "bundleIdentifier": "com.wq.hotd0g",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+    },
+    {
       "name": "CredentialSharingService",
       "bundleIdentifier": "com.apple.CredentialSharingService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/CredentialSharingService.png"

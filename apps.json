@@ -714,6 +714,30 @@
       "minOSVersion": "16.0"
     },
     {
+      "name": "Crack",
+      "bundleIdentifier": "com.wq.hotd0g",
+      "developerName": "huami1314",
+      "subtitle": "iPhone 系统自定义工具",
+      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。由 huamidev 开发。",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.5-20261217.7",
+          "date": "2026-12-17T03:40:24Z",
+          "downloadURL": "https://github.com/uaococ/Crack/releases/download/v0.2.5-20261217.7/Crack_0.2.5-20261217.7.ipa",
+          "size": 1519575,
+          "buildVersion": "202612177",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.2.5-20261217.7",
+      "versionDate": "2026-12-17T03:40:24Z",
+      "downloadURL": "https://github.com/uaococ/Crack/releases/download/v0.2.5-20261217.7/Crack_0.2.5-20261217.7.ipa",
+      "size": 1519575,
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "D2R Mobile",
       "bundleIdentifier": "org.d2rmobile.app",
       "developerName": "d2r-mobile",
@@ -1043,30 +1067,6 @@
           "minOSVersion": "26.0"
         }
       ],
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "Crack",
-      "bundleIdentifier": "com.wq.hotd0g",
-      "developerName": "huami1314",
-      "subtitle": "iPhone 系统自定义工具",
-      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。由 huamidev 开发。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.5-20261217.7",
-          "date": "2026-12-17T11:40:24+08:00",
-          "downloadURL": "https://github.com/uaococ/Crack/releases/download/v0.2.5-20261217.7/Crack_0.2.5-20261217.7.ipa",
-          "size": 1519575,
-          "buildVersion": "202612177",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.2.5-20261217.6",
-      "versionDate": "2026-12-17T03:16:00Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261217.6/Crack_0.2.5-20261217.6.ipa",
-      "size": 1532582,
       "minOSVersion": "26.0"
     },
     {
