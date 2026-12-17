@@ -267,6 +267,11 @@
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/WidgetRenderer.png"
     },
     {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+    },
+    {
       "name": "BCD",
       "bundleIdentifier": "com.thebcd69.bcd",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp"

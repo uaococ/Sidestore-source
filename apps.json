@@ -41,6 +41,30 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "手机端电池底层遥测体检",
+      "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志。读取 iOS 每日生成的本地分析日志，在手机上直接显示电池底层遥测数据：真实容量保持率、循环次数、电芯内阻、满充/原始/设计容量、Qmax、电池真伪与历史趋势。只读不写系统文件。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/BattLab/main/Sources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "buildVersion": "3",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "0.1.2",
+      "versionDate": "2026-12-16T08:41:41Z",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
       "developerName": "Kianuni",
