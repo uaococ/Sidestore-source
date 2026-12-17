@@ -431,16 +431,16 @@
       "tintColor": "A405FA",
       "versions": [
         {
-          "version": "0.7.0-20261214.1+ef536e72",
-          "date": "2026-12-14T17:23:50Z",
-          "size": 18788028,
+          "version": "0.7.0-20261217.3+8abd088",
+          "date": "2026-12-17T06:25:13Z",
+          "size": 18837188,
           "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.7.0-20261214.1+ef536e72",
-      "versionDate": "2026-12-14T17:23:50Z",
-      "size": 18788028,
+      "version": "0.7.0-20261217.3+8abd088",
+      "versionDate": "2026-12-17T06:25:13Z",
+      "size": 18837188,
       "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa"
     },
     {
