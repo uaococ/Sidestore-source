@@ -719,7 +719,7 @@
       "developerName": "huami1314",
       "subtitle": "iPhone 系统自定义工具",
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。由 huamidev 开发。",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
         {
@@ -731,10 +731,10 @@
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.2.5-20261217.7",
-      "versionDate": "2026-12-17T03:40:24Z",
-      "downloadURL": "https://github.com/uaococ/Crack/releases/download/v0.2.5-20261217.7/Crack_0.2.5-20261217.7.ipa",
-      "size": 1519575,
+      "version": "0.2.5-20261217.10",
+      "versionDate": "2026-12-17T04:52:45Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261217.10/Facet_0.2.5-20261217.10.ipa",
+      "size": 1520304,
       "minOSVersion": "26.0"
     },
     {
