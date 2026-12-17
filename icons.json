@@ -712,6 +712,11 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp"
     },
     {
+      "name": "Facet",
+      "matchName": "Facet",
+      "iconURL": "https://raw.githubusercontent.com/uaococ/Crack/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+    },
+    {
       "name": "FaceTime",
       "bundleIdentifier": "com.apple.facetime",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/FaceTime.png"
@@ -990,11 +995,6 @@
       "name": "HomePod Setup",
       "bundleIdentifier": "com.apple.HDSViewService",
       "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Home.png"
-    },
-    {
-      "name": "hotd0g",
-      "matchName": "hotd0g",
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/hotd0g.png"
     },
     {
       "name": "Husk",
@@ -2144,11 +2144,6 @@
     {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.WQManager",
-      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png"
-    },
-    {
-      "name": "WQManager",
-      "matchName": "WQManager",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png"
     },
     {
