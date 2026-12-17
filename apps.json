@@ -346,31 +346,6 @@
       "minOSVersion": "15.6"
     },
     {
-      "name": "Seekly",
-      "bundleIdentifier": "cc.forserein.needseek",
-      "developerName": "maow318",
-      "subtitle": "NodeSeek 社区第三方 iOS 客户端",
-      "localizedDescription": "Seekly 5.2 (1)，最低 iOS 16.0。\n\n`Seekly-5.2-unsigned.ipa` 是无签名包，用 TrollStore、AltStore / SideStore、Sideloadly 或自己的证书签名后安装。\n\nSHA-256：\n\n```\nc0c59ccc41a0370fe2e47ee089b0aa7a9c0ad0a9ef832ab4d0e60c5107e82061  Seekly-5.2-unsigned.ipa\n```",
-      "versions": [
-        {
-          "version": "5.2",
-          "date": "2026-10-11",
-          "localizedDescription": "Seekly 5.2 (1)，最低 iOS 16.0。\n\n`Seekly-5.2-unsigned.ipa` 是无签名包，用 TrollStore、AltStore / SideStore、Sideloadly 或自己的证书签名后安装。\n\nSHA-256：\n\n```\nc0c59ccc41a0370fe2e47ee089b0aa7a9c0ad0a9ef832ab4d0e60c5107e82061  Seekly-5.2-unsigned.ipa\n```",
-          "downloadURL": "https://github.com/maow318/seekly-open/releases/download/v5.2/Seekly-5.2-unsigned.ipa",
-          "size": 2780084,
-          "buildVersion": "1",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "5.2",
-      "versionDate": "2026-10-11T03:55:31Z",
-      "versionDescription": "Seekly 5.2 (1)，最低 iOS 16.0。\n\n`Seekly-5.2-unsigned.ipa` 是无签名包，用 TrollStore、AltStore / SideStore、Sideloadly 或自己的证书签名后安装。\n\nSHA-256：\n\n```\nc0c59ccc41a0370fe2e47ee089b0aa7a9c0ad0a9ef832ab4d0e60c5107e82061  Seekly-5.2-unsigned.ipa\n```",
-      "downloadURL": "https://github.com/maow318/seekly-open/releases/download/v5.2/Seekly-5.2-unsigned.ipa",
-      "size": 2780084,
-      "iconURL": "https://raw.githubusercontent.com/uaococ/source/main/icons/Seekly.png",
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
