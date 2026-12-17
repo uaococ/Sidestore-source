@@ -202,7 +202,7 @@
       "versions": [
         {
           "version": "0.2.5-20261217.10",
-          "date": "2026-12-17T04:52:45Z",
+          "date": "2026-12-17T04:52:13Z",
           "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261217.10/Facet_0.2.5-20261217.10.ipa",
           "size": 1520304,
           "buildVersion": "2026121710",
@@ -210,7 +210,7 @@
         }
       ],
       "version": "0.2.5-20261217.10",
-      "versionDate": "2026-12-17T04:52:45Z",
+      "versionDate": "2026-12-17T04:52:13Z",
       "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261217.10/Facet_0.2.5-20261217.10.ipa",
       "size": 1520304,
       "minOSVersion": "26.0"
@@ -432,14 +432,14 @@
       "versions": [
         {
           "version": "0.7.0-20261217.3+8abd088",
-          "date": "2026-12-17T06:25:13Z",
+          "date": "2026-12-17T06:35:06Z",
           "size": 18837188,
           "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
           "minOSVersion": "15.0"
         }
       ],
       "version": "0.7.0-20261217.3+8abd088",
-      "versionDate": "2026-12-17T06:25:13Z",
+      "versionDate": "2026-12-17T06:35:06Z",
       "size": 18837188,
       "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa"
     },
