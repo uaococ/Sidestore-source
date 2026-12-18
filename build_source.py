@@ -16,8 +16,12 @@ Otherwise the app is skipped and left unchanged.
 
 Version comes from the release tag (leading "v" stripped). For moving
 tags ("latest", "nightly") the version is parsed from the asset
-filename; if that fails the current version string is kept and only
-the file (URL/size/date) is refreshed.
+filename (an optional "v" before the version is tolerated, e.g.
+"WQManager-v0.7.1-...-unsigned.ipa"); if the filename carries no
+version (e.g. "SideStore.ipa") it is parsed from the release name
+(e.g. "SideStore 0.7.0-20261218.6+da3afa4"); if that also fails the
+current version string is kept and only the file (URL/size/date) is
+refreshed.
 """
 import difflib
 import json
@@ -106,13 +110,29 @@ def pick_asset(assets, current_file):
     return None, "multiple IPAs, no clear match"
 
 
-def version_from(tag, asset_name, current_version):
+MOVING_VERSION_RE = (
+    r"(\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+(?:\+[0-9a-f]+)?)?)")
+
+
+def version_from(tag, asset_name, current_version, release_name=""):
     if tag in ("latest", "nightly"):
-        # moving tag: try <name>-<version>-... / <name>_<version>.ipa patterns
+        # moving tag: try <name>-<version>-... / <name>_<version>.ipa
+        # patterns, tolerating a "v" before the version
+        # (e.g. WQManager-v0.7.1-20261218.170-unsigned.ipa)
         stem = re.sub(r"\.ipa$", "", asset_name, flags=re.I)
-        m = re.search(r"[-_](\d+\.\d+(?:\.\d+)?(?:-\d{8}\.\d+\+[0-9a-f]+)?)(?:[-_]|$)", stem)
-        if m and not current_version.startswith(m.group(1)):
-            return m.group(1)
+        m = re.search(r"[-_]v?" + MOVING_VERSION_RE + r"(?:[-_]|$)", stem)
+        if m:
+            return current_version if current_version.startswith(
+                m.group(1)) else m.group(1)
+        # filename carries no version (e.g. SideStore.ipa): fall back
+        # to the release name (e.g. "SideStore 0.7.0-20261218.6+da3afa4").
+        # A dotted version is required, so names like
+        # "Nightly Release @ 20261214" do not match.
+        m = re.search(r"(?<![\d.])" + MOVING_VERSION_RE + r"(?![\d.])",
+                      release_name or "")
+        if m:
+            return current_version if current_version.startswith(
+                m.group(1)) else m.group(1)
         return current_version
     v = tag[1:] if tag.startswith("v") and len(tag) > 1 and tag[1].isdigit() else tag
     v = re.sub(r"-release$", "", v)
@@ -165,7 +185,8 @@ def main():
         if asset is None:
             skipped.append((name, why))
             continue
-        version = version_from(release["tag_name"], asset["name"], app["version"])
+        version = version_from(release["tag_name"], asset["name"],
+                               app["version"], release.get("name") or "")
         if asset["browser_download_url"] == app["downloadURL"]:
             version = app["version"]  # same file: keep the curated version string
         new_num, cur_num = numeric_version(version), numeric_version(app["version"])
