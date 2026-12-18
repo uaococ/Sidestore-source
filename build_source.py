@@ -28,7 +28,7 @@ import urllib.request
 import urllib.error
 from urllib.parse import unquote
 
-SOURCE_NAME = "uaococ IPA"
+SOURCE_NAME = "uaococ"
 SOURCE_IDENTIFIER = "com.uaococ.app.source"
 SOURCE_DESCRIPTION = (
     "uaococ 自行维护的 SideStore 订阅源（AltStore 格式）：每个应用直接从其 "
