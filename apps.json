@@ -201,18 +201,24 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.5-20261218.1",
-          "date": "2026-12-18T07:50:19Z",
-          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261218.1/Facet_0.2.5-20261218.1.ipa",
-          "size": 1401393,
-          "buildVersion": "202612181",
+          "version": "0.2.5-20261219.1",
+          "date": "2026-12-18T19:01:01Z",
+          "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261219.1/Facet_0.2.5-20261219.1.ipa",
+          "size": 1479051,
+          "buildVersion": "202612191",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.2.5-20261218.1",
-      "versionDate": "2026-12-18T07:50:19Z",
-      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261218.1/Facet_0.2.5-20261218.1.ipa",
-      "size": 1401393,
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      },
+      "version": "0.2.5-20261219.1",
+      "buildVersion": "202612191",
+      "versionDate": "2026-12-18T19:01:01Z",
+      "downloadURL": "https://github.com/uaococ/Facet/releases/download/v0.2.5-20261219.1/Facet_0.2.5-20261219.1.ipa",
+      "size": 1479051,
       "minOSVersion": "26.0"
     },
     {
