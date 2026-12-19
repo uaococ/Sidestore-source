@@ -447,7 +447,12 @@
       "version": "0.7.0-20261218.6+da3afa4",
       "versionDate": "2026-12-18T06:54:05Z",
       "size": 18572280,
-      "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa"
+      "downloadURL": "https://github.com/uaococ/SideStore/releases/download/latest/SideStore.ipa",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      }
     },
     {
       "name": "Simple Live",
@@ -886,7 +891,12 @@
       "downloadURL": "https://github.com/uaococ/WQManager/releases/download/latest/WQManager-v0.7.1-20261218.170-unsigned.ipa",
       "size": 993971,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
-      "minOSVersion": "26.0"
+      "minOSVersion": "26.0",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ]
+      }
     }
   ],
   "news": [
